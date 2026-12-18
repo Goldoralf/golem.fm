@@ -15,12 +15,12 @@
    "title": "Playing is safe. One thing to look at.",
    "bad": 0,
    "warn": 1,
-   "at": 1795794134.409
+   "at": 1797615788.127
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1795793880.577,
+   "skipped_at": 1797615534.109,
    "verdict": null
   },
   "display": {
@@ -66,6 +66,9 @@
   },
   "live_lock": false,
   "latency_ms": null,
+  "latency_source": null,
+  "latency_split": null,
+  "latency_period": null,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -76,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1795794120,
+   "t": 1797615773,
    "issues": [],
-   "ok": true,
-   "checked": 0
+   "checked": 0,
+   "ok": true
   },
   "rig_unmounted": [
    {
@@ -131,7 +134,7 @@
    "slots": [],
    "len": 0.0,
    "pos": 0.0,
-   "t": 1795794113.4727938,
+   "t": 1797615765.866192,
    "countin": null
   },
   "backing": {
@@ -358,7 +361,8 @@
      "nth": 1,
      "label": "Guitar",
      "icon": "🎸",
-     "name": "Guitar 1"
+     "name": "Guitar 1",
+     "title": "Guitar 1"
     },
     {
      "ch": "2",
@@ -477,17 +481,18 @@
   "perf": {
    "recording": false,
    "file": "",
-   "started_at": ""
+   "started_at": "",
+   "started_epoch_ms": null
   },
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 53540347904,
+   "free": 31955869696,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 33014,
+   "seconds": 18024,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -527,22 +532,22 @@
    ],
    "events": [
     {
-     "at": "2026-10-23T01:20:17",
-     "ev": "plug",
-     "name": "Alesis‭ Alesis Nitro",
-     "kind": "drums",
-     "label": "drum module — Alesis Nitro"
-    },
-    {
-     "at": "2026-11-22T00:20:20",
+     "at": "2026-11-27T20:10:43",
      "ev": "plug",
      "name": "AKAI MPK Mini Mk II",
      "kind": "unknown",
      "label": "unknown MIDI device"
+    },
+    {
+     "at": "2026-11-27T19:58:37",
+     "ev": "plug",
+     "name": "Alesis‭ Alesis Nitro",
+     "kind": "drums",
+     "label": "drum module — Alesis Nitro"
     }
    ]
   },
-  "updated": 1795794133.7709281,
+  "updated": 1797615788.4228175,
   "profile": "desktop",
   "ui": {
    "windows": 0,
@@ -566,7 +571,31 @@
     "reason": "golem is running",
     "auto": true,
     "on_battery": false,
-    "available": true
+    "available": true,
+    "cpu": {
+     "awake": {
+      "held": true,
+      "us": 20,
+      "denied_states": [
+       "C2_ACPI",
+       "C3_ACPI"
+      ],
+      "available": true,
+      "writable": true
+     },
+     "threads": {
+      "cpus": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10
+      ],
+      "pinned": 1,
+      "hybrid": true
+     }
+    }
    },
    "git_branch": "HEAD",
    "git_clean": true,
@@ -589,14 +618,52 @@
    "audio_srate": 48000,
    "audio_latency_ms": null,
    "audio_latency_source": null,
+   "audio_latency_by_size": {
+    "32": [
+     2.7,
+     "buffers"
+    ],
+    "64": [
+     5.3,
+     "buffers"
+    ],
+    "96": [
+     8.0,
+     "buffers"
+    ],
+    "128": [
+     10.7,
+     "buffers"
+    ],
+    "192": [
+     16.0,
+     "buffers"
+    ],
+    "256": [
+     21.3,
+     "buffers"
+    ],
+    "384": [
+     32.0,
+     "buffers"
+    ],
+    "512": [
+     42.7,
+     "buffers"
+    ],
+    "1024": [
+     85.3,
+     "buffers"
+    ]
+   },
    "audio_driver_override": null,
    "serial": "<redacted>",
    "engine": {
     "id": "ardour",
     "name": "Golem Engine",
-    "version": "golem-engine-9.9-g5"
+    "version": "golem-engine-9.9-g11-3-gcd70aa8b39"
    },
-   "audio_dsp_load": 49.6,
+   "audio_dsp_load": 60.1,
    "audio_backend": "Dummy",
    "audio_live_buffer": true
   }

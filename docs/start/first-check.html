@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The first-install check — golem doc</title>
-  <meta name="description" content="The first time your golem starts, it checks itself — and then asks you three things only you can do: play, listen, press a switch. Two minutes, once, and…">
+  <meta name="description" content="The first time your golem starts, it checks itself — and then asks you three things only you can do: play, listen, press a switch. Last, it finds the…">
   <link rel="canonical" href="https://golem.fm/docs/start/first-check.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="golem">
   <meta property="og:title" content="The first-install check — golem doc">
-  <meta property="og:description" content="The first time your golem starts, it checks itself — and then asks you three things only you can do: play, listen, press a switch. Two minutes, once, and…">
+  <meta property="og:description" content="The first time your golem starts, it checks itself — and then asks you three things only you can do: play, listen, press a switch. Last, it finds the…">
   <meta property="og:url" content="https://golem.fm/docs/start/first-check.html">
   <meta property="og:image" content="https://golem.fm/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0d0f12">
-  <link rel="icon" href="../../golem-app/60b5277/favicon.ico">
-  <link rel="stylesheet" href="../../assets/site.css?v=577329ee8e">
+  <link rel="icon" href="../../golem-app/69a1a79/favicon.ico">
+  <link rel="stylesheet" href="../../assets/site.css?v=427cca3a0c">
   <script data-goatcounter="https://golem.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -83,22 +83,24 @@
       <h1>The first-install check</h1>
       <span class="docs-badge">golem</span>
       <div class="docs-body">
-<p>The first time your golem starts, it checks itself — and then asks you three things only you can do: play, listen, press a switch. Two minutes, once, and you know the golem works on your gear.</p>
+<p>The first time your golem starts, it checks itself — and then asks you three things only you can do: play, listen, press a switch. Last, it finds the audio buffer that holds on this computer. Three minutes, once, and you know the golem works on your gear.</p>
 <h2 id="s1">The first-install check</h2>
 <figure class="doc-screen" data-panel='{&quot;example&quot;: &quot;first-check&quot;}'><div class="gs-stage"></div><figcaption>The first-install check: what the golem checked alone, then your three gestures.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
 <p>The check opens by itself after the first boot, in place of the Live screen. The top lines are what the golem checked alone: the engine, the sound card, the factory content, the first preset and its files. Then come the three gestures:</p>
 <ol><li><strong>Plug and play</strong> — your instrument in, sound measured;</li><li><strong>Listen</strong> — the click plays on the main outputs;</li><li><strong>Press a switch</strong> — the pedalboard answers.</li></ol>
-<p><strong>Skip for now</strong> always leaves. You can run the check again any time from <strong>Settings ▸ System ▸ Health ▸ Check now ▸ Inputs, output, pedalboard</strong>.</p>
+<p>A fourth line, <strong>Audio stability</strong>, needs no gesture: the golem tries smaller and smaller buffers and keeps the smallest one that plays without clicks.</p>
+<p><strong>Skip for now</strong> always leaves. You can run the check again any time from <strong>Settings ▸ System ▸ Health ▸ Full check ▸ Start</strong>.</p>
 <h2 id="s2">Guitar in, sound out</h2>
 <figure class="doc-screen" data-panel='{&quot;example&quot;: &quot;first-check-input&quot;}'><div class="gs-stage"></div><figcaption>Plug and play: the golem listens to every input of the card at once.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
-<p><strong>Plug into any input and play.</strong> The golem watches every input of the card and keeps the one where it hears you — <em>We hear IN 2. What is plugged in?</em> The instrument the card already expects is pre-selected; confirm it, or tap another: guitar, bass, voice, keys, line.</p>
+<p><strong>Plug into any input and play.</strong> The golem watches every input of the card and keeps the one where it hears you — <em>We hear IN 2. What is plugged in?</em> The instrument the card already expects is pre-selected; confirm it, or tap another: Guitar, Bass, Voice, Keys, Line.</p>
 <p>While you play, it judges the <strong>input gain</strong> of your card, live, as you turn the knob:</p>
 <ul><li><strong>low</strong> — under −24 dBFS: turn the gain up on the card;</li><li><strong>good</strong>;</li><li><strong>hot</strong> — over −3 dBFS, or the input clipped: turn it down.</li></ul>
-<p>Then <strong>Listen</strong>: the golem starts the click on the main outputs and asks whether you hear it. Then <strong>Press a switch</strong>: any switch of the pedalboard, within thirty seconds.</p>
+<p>Then <strong>Listen</strong>: the golem starts the click on the main outputs and asks whether you hear it. Then <strong>Press a switch</strong>: any switch of the pedalboard, within thirty seconds. No pedalboard yet? <strong>No pedalboard — skip</strong>.</p>
 <h2 id="s3">When something is missing</h2>
 <figure class="doc-screen" data-panel='{&quot;example&quot;: &quot;first-check-done&quot;}'><div class="gs-stage"></div><figcaption>The verdict: what worked, and what to look at.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
 <p>The last screen gives the verdict. <em>Ready: sound in, sound out, the pedalboard answers</em> — play. Otherwise it says what is missing, in the order it matters:</p>
-<ul><li><strong>No signal came in</strong> — check the cable and the input gain, then try again: nothing else can be judged without sound in;</li><li><strong>One adjustment: the input gain</strong> — everything works, the level is not right yet;</li><li><strong>Sound comes in but the click was not heard</strong> — check that the monitors are on and plugged into the main output;</li><li><strong>Almost ready: one thing left</strong> — the pedalboard did not answer. You can play from the screen; <strong>Try the pedalboard again</strong> replays only that gesture.</li></ul>
+<ul><li><strong>No signal came in</strong> — check the cable and the input gain, then try again: nothing else can be judged without sound in;</li><li><strong>Ready, one adjustment: the input gain</strong> — everything works, the level is not right yet;</li><li><strong>Sound comes in but the click was not heard</strong> — check that the monitors are on and plugged into the main output;</li><li><strong>Almost ready: sound in and out, one thing left</strong> — the pedalboard did not answer. You can play from the screen; <strong>Try the pedalboard again</strong> replays only that gesture;</li><li><strong>Ready, but this computer interrupts the audio</strong> — even the largest buffer clicked: Settings ▸ Health says what holds the processor.</li></ul>
+<p><strong>Open golem →</strong> goes to the Live screen.</p>
 <p>Nothing to plug in yet? <strong>Nothing to plug in — skip</strong> leaves that gesture. The golem remembers what it saw on day one: if something stops working later, Health and golem.fm know it used to work.</p>
       </div>
       <nav class="docs-pager" aria-label="Previous and next page"><a class="docs-pager__prev" href="../start/unbox.html"><small>Previous</small>Unbox and plug in the golem</a><a class="docs-pager__next" href="../start/tour.html"><small>Next</small>A tour of the golem</a></nav>

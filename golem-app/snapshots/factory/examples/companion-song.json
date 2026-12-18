@@ -15,12 +15,12 @@
    "title": "Playing is safe. One thing to look at.",
    "bad": 0,
    "warn": 1,
-   "at": 1795794220.35
+   "at": 1797615873.591
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1795793880.577,
+   "skipped_at": 1797615534.109,
    "verdict": null
   },
   "display": {
@@ -66,6 +66,9 @@
   },
   "live_lock": false,
   "latency_ms": null,
+  "latency_source": null,
+  "latency_split": null,
+  "latency_period": null,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -76,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1795794182,
+   "t": 1797615835,
    "issues": [],
-   "ok": true,
-   "checked": 0
+   "checked": 0,
+   "ok": true
   },
   "rig_unmounted": [
    {
@@ -131,7 +134,7 @@
    "slots": [],
    "len": 0.0,
    "pos": 0.0,
-   "t": 1795794113.4727938,
+   "t": 1797615765.866192,
    "countin": null
   },
   "backing": {
@@ -358,7 +361,8 @@
      "nth": 1,
      "label": "Guitar",
      "icon": "🎸",
-     "name": "Guitar 1"
+     "name": "Guitar 1",
+     "title": "Guitar 1"
     },
     {
      "ch": "2",
@@ -477,17 +481,18 @@
   "perf": {
    "recording": false,
    "file": "",
-   "started_at": ""
+   "started_at": "",
+   "started_epoch_ms": null
   },
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 53512298496,
+   "free": 31954780160,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 32994,
+   "seconds": 18024,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -527,22 +532,22 @@
    ],
    "events": [
     {
-     "at": "2026-10-23T01:20:17",
-     "ev": "plug",
-     "name": "Alesis‭ Alesis Nitro",
-     "kind": "drums",
-     "label": "drum module — Alesis Nitro"
-    },
-    {
-     "at": "2026-11-22T00:20:20",
+     "at": "2026-11-27T20:10:43",
      "ev": "plug",
      "name": "AKAI MPK Mini Mk II",
      "kind": "unknown",
      "label": "unknown MIDI device"
+    },
+    {
+     "at": "2026-11-27T19:58:37",
+     "ev": "plug",
+     "name": "Alesis‭ Alesis Nitro",
+     "kind": "drums",
+     "label": "drum module — Alesis Nitro"
     }
    ]
   },
-  "updated": 1795794224.5989912,
+  "updated": 1797615875.0071545,
   "profile": "desktop",
   "ui": {
    "windows": 0,

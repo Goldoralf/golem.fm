@@ -1,6 +1,6 @@
 {
- "dir": "60b5277",
- "commit": "60b5277c23666aa6910a3917d37eaa52879a6dde",
+ "dir": "69a1a79",
+ "commit": "69a1a7955067eadf1d486b0cc552828106727def",
  "catalog_version": 52,
  "post_reads": [
   "/api/backing/drawer",
@@ -10,7 +10,7 @@
  ],
  "shell_v": "93cfc4ccfc",
  "snapshots": {
-  "factory": "60b5277c23666aa6910a3917d37eaa52879a6dde"
+  "factory": "69a1a7955067eadf1d486b0cc552828106727def"
  },
  "main": "factory"
 }

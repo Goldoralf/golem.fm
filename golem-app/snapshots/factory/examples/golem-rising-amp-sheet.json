@@ -15,12 +15,12 @@
    "title": "Playing is safe. One thing to look at.",
    "bad": 0,
    "warn": 1,
-   "at": 1795794023.755
+   "at": 1797615677.344
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1795793880.577,
+   "skipped_at": 1797615534.109,
    "verdict": null
   },
   "display": {
@@ -66,6 +66,9 @@
   },
   "live_lock": false,
   "latency_ms": null,
+  "latency_source": null,
+  "latency_split": null,
+  "latency_period": null,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -76,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1795794016,
+   "t": 1797615670,
    "issues": [],
-   "ok": true,
-   "checked": 0
+   "checked": 0,
+   "ok": true
   },
   "rig_unmounted": [
    {
@@ -357,7 +360,8 @@
      "nth": 1,
      "label": "Guitar",
      "icon": "🎸",
-     "name": "Guitar 1"
+     "name": "Guitar 1",
+     "title": "Guitar 1"
     },
     {
      "ch": "2",
@@ -476,17 +480,18 @@
   "perf": {
    "recording": false,
    "file": "",
-   "started_at": ""
+   "started_at": "",
+   "started_epoch_ms": null
   },
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 53545459712,
+   "free": 31959732224,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 33017,
+   "seconds": 18027,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -526,22 +531,22 @@
    ],
    "events": [
     {
-     "at": "2026-10-23T01:20:17",
-     "ev": "plug",
-     "name": "Alesis‭ Alesis Nitro",
-     "kind": "drums",
-     "label": "drum module — Alesis Nitro"
-    },
-    {
-     "at": "2026-11-22T00:20:20",
+     "at": "2026-11-27T20:10:43",
      "ev": "plug",
      "name": "AKAI MPK Mini Mk II",
      "kind": "unknown",
      "label": "unknown MIDI device"
+    },
+    {
+     "at": "2026-11-27T19:58:37",
+     "ev": "plug",
+     "name": "Alesis‭ Alesis Nitro",
+     "kind": "drums",
+     "label": "drum module — Alesis Nitro"
     }
    ]
   },
-  "updated": 1795794025.7620409,
+  "updated": 1797615678.0319517,
   "profile": "desktop",
   "ui": {
    "windows": 0,
@@ -618,7 +623,7 @@
         "B": true,
         "C": true,
         "D": true,
-        "E": true
+        "E": false
        }
       },
       {
@@ -648,7 +653,7 @@
         "B": false,
         "C": false,
         "D": false,
-        "E": true
+        "E": false
        }
       },
       {
@@ -663,7 +668,7 @@
         "B": false,
         "C": false,
         "D": true,
-        "E": false
+        "E": true
        }
       },
       {
@@ -678,7 +683,7 @@
         "B": true,
         "C": false,
         "D": true,
-        "E": false
+        "E": true
        }
       },
       {
@@ -708,7 +713,7 @@
         "B": false,
         "C": false,
         "D": true,
-        "E": true
+        "E": false
        }
       },
       {
@@ -889,7 +894,7 @@
            {
             "id": "rect",
             "label": "Mesa Dual Rectifier",
-            "model": "576906",
+            "model": 576893,
             "params": {
              "input": 0,
              "output": 0
@@ -1064,10 +1069,11 @@
          "chorus": true,
          "dly": true,
          "emet-7ncs": false,
-         "jc": false,
          "killswitch-4gqg": false,
          "met": false,
-         "oct": false
+         "oct": false,
+         "rect": false,
+         "v30": false
         },
         "params": {
          "met": {
@@ -1088,7 +1094,9 @@
          "dly": false,
          "killswitch-4gqg": false,
          "met": true,
-         "oct": false
+         "oct": false,
+         "rect": false,
+         "v30": false
         },
         "params": {
          "met": {
@@ -1110,7 +1118,10 @@
         "blocks": {
          "chorus": false,
          "dly": false,
+         "eq": true,
+         "jc": false,
          "killswitch-4gqg": false,
+         "met": true,
          "oct": false,
          "reverb-shimmer-ikua": false
         },
@@ -1132,6 +1143,7 @@
         "blocks": {
          "chorus": true,
          "dly": true,
+         "jc": false,
          "killswitch-4gqg": false,
          "oct": false
         },
@@ -1151,18 +1163,15 @@
         "id": "st-guitar-1-E",
         "name": "Octave Dive",
         "blocks": {
-         "chorus": false,
-         "dly": true,
+         "chorus": true,
+         "dly": false,
          "emet-7ncs": false,
+         "jc": false,
          "met": false,
-         "oct": true,
-         "reverb-shimmer-ikua": false
+         "oct": false,
+         "shem-ogmr": false
         },
-        "params": {
-         "killswitch-4gqg": {
-          "trigger": "Engage"
-         }
-        },
+        "params": {},
         "branches": {
          "lane-b": {
           "mute": true
@@ -1593,6 +1602,7 @@
         "name": "Scream",
         "blocks": {
          "dly-3": false,
+         "eq": true,
          "formant": false,
          "scream": true
         },
@@ -1626,10 +1636,11 @@
        "chorus": true,
        "dly": true,
        "emet-7ncs": false,
-       "jc": false,
        "killswitch-4gqg": false,
        "met": false,
        "oct": false,
+       "rect": false,
+       "v30": false,
        "chorus-2": true,
        "glitch": false,
        "dly-3": false,
@@ -1678,6 +1689,8 @@
        "killswitch-4gqg": false,
        "met": true,
        "oct": false,
+       "rect": false,
+       "v30": false,
        "chorus-2": false,
        "glitch": true,
        "dly-3": true,
@@ -1726,7 +1739,10 @@
       "blocks": {
        "chorus": false,
        "dly": false,
+       "eq": true,
+       "jc": false,
        "killswitch-4gqg": false,
+       "met": true,
        "oct": false,
        "reverb-shimmer-ikua": false,
        "glitch": false,
@@ -1776,6 +1792,7 @@
       "blocks": {
        "chorus": true,
        "dly": true,
+       "jc": false,
        "killswitch-4gqg": false,
        "oct": false,
        "chorus-2": false,
@@ -1834,12 +1851,13 @@
       "id": "E",
       "name": "Octave Dive",
       "blocks": {
-       "chorus": false,
-       "dly": true,
+       "chorus": true,
+       "dly": false,
        "emet-7ncs": false,
+       "jc": false,
        "met": false,
-       "oct": true,
-       "reverb-shimmer-ikua": false,
+       "oct": false,
+       "shem-ogmr": false,
        "glitch": false,
        "dly-3": false,
        "formant": true,
@@ -1847,9 +1865,6 @@
        "chorus-2": false
       },
       "params": {
-       "killswitch-4gqg": {
-        "trigger": "Engage"
-       },
        "formant": {
         "formant": -5,
         "growl": 40

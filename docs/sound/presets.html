@@ -16,8 +16,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0d0f12">
-  <link rel="icon" href="../../golem-app/60b5277/favicon.ico">
-  <link rel="stylesheet" href="../../assets/site.css?v=577329ee8e">
+  <link rel="icon" href="../../golem-app/69a1a79/favicon.ico">
+  <link rel="stylesheet" href="../../assets/site.css?v=427cca3a0c">
   <script data-goatcounter="https://golem.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -91,7 +91,7 @@
 <p class="doc-step"><button type="button" class="doc-step__show" data-step='{&quot;of&quot;: &quot;rig&quot;, &quot;halo&quot;: &quot;designer.lanes&quot;}'>Show me</button></p>
 <ul><li><strong>The chain of the open lane</strong>, from the input on the left to the output on the right. Guitar 1 here: a gate, a drive and a boost, then two amps side by side — a Mesa Dual Rectifier into a Mesa cabinet on branch A, a Roland on branch B — mixed back together, then EQ, pitch, chorus, shimmer, kill switch, delay and reverb. A dashed tile is a block switched off in this scene: here the pitch, the chorus, the kill switch and the delay. Tap a block to open its drawer.</li></ul>
 <p class="doc-step"><button type="button" class="doc-step__show" data-step='{&quot;of&quot;: &quot;rig&quot;, &quot;halo&quot;: &quot;designer.chain&quot;}'>Show me</button></p>
-<ul><li><strong>The line above the chain</strong> tells where this preset lives. <code>#12 Factory Golem</code>: it is bank 12 of the setlist on your pedalboard (tap to move it). The small grid is your pedalboard in miniature — tap it to read what each switch does. The song loaded with the preset (its backing, its arrangement) and the tempo follow.</li></ul>
+<ul><li><strong>The rest of the tab line</strong> tells where this preset lives. <code>#12 Factory Golem</code>: it is bank 12 of the setlist on your pedalboard (tap to move it). The small grid is your pedalboard in miniature — tap it to read what each switch does. The song loaded with the preset (its backing, its arrangement) and the tempo follow.</li></ul>
 <p class="doc-step"><button type="button" class="doc-step__show" data-step='{&quot;of&quot;: &quot;rig&quot;, &quot;halo&quot;: &quot;designer.bank designer.foot designer.song designer.bpm&quot;}'>Show me</button></p>
 <ul><li><strong>The patch chip</strong> says which patch this lane came from: <em>Eight-String Nu</em>. When you change the lane, the chip adds <code>· edited</code> — the lane is no longer exactly that patch.</li></ul>
 <p class="doc-step"><button type="button" class="doc-step__show" data-step='{&quot;of&quot;: &quot;rig&quot;, &quot;halo&quot;: &quot;designer.patch&quot;}'>Show me</button></p>
@@ -100,14 +100,14 @@
 <p>A scene is a state of the whole preset — not of one instrument. When you step on a scene, every lane changes together: which blocks are on, how the knobs are set, how loud each instrument is.</p>
 <ul><li><strong>The letters at the top</strong> are the scenes: A to E are the five scene switches of the pedalboard (#1 to #5). Tap a letter to edit that scene in the Designer; the chain shows what plays in it. Low Tide names them <em>Dream Clean</em>, <em>Whisper Verse</em>, <em>Heavy Low</em>, <em>Shoegaze Wall</em> and <em>Octave Dive</em>.</li></ul>
 <p class="doc-step"><button type="button" class="doc-step__show" data-step='{&quot;of&quot;: &quot;scn&quot;, &quot;halo&quot;: &quot;designer.scenes&quot;}'>Show me</button></p>
-<ul><li><strong>The name of the scene you are editing</strong> sits on the line above the chain. Tap it to rename the scene and set the level of each instrument in it.</li></ul>
+<ul><li><strong>The name of the scene you are editing</strong> sits on that tab line too, after the bank. Tap it to rename the scene and set the level of each instrument in it.</li></ul>
 <p class="doc-step"><button type="button" class="doc-step__show" data-step='{&quot;of&quot;: &quot;scn&quot;, &quot;halo&quot;: &quot;designer.scene-name&quot;}'>Show me</button></p>
 <figure class="doc-screen" data-panel='{&quot;example&quot;: &quot;golem-rising-scene-sheet&quot;, &quot;halo&quot;: &quot;designer.scene-sheet&quot;}'><div class="gs-stage"></div><figcaption>Scene B&#x27;s sheet: its name, and the level of each instrument in it.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
 <p>The scene sheet says it plainly: <em>blocks on/off, knob overrides and the levels below are recalled together when you step on B</em>. In Whisper Verse, the synth sits 3 dB down and the guitar 1 dB.</p>
 <p>A preset can have up to eight scenes; a new one is added from the first empty letter.</p>
 <h2 id="s3">Scenes &amp; sounds</h2>
 <figure class="doc-screen" data-panel='{&quot;example&quot;: &quot;golem-rising-scenes-sheet&quot;, &quot;halo&quot;: &quot;designer.scenes-sheet&quot;}'><div class="gs-stage"></div><figcaption>Scenes &amp; sounds: what each instrument plays in each scene of Low Tide.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
-<p><strong>Scenes &amp; sounds</strong> (in the <code>⋯</code> menu) is the whole preset on one sheet: one row per instrument, one column per scene. Each cell is the sound that instrument plays in that scene, with a name you choose — <em>Whisper Clean</em>, <em>Clean Low</em>, <em>Glitch Haze</em>. A dotted cell (<code>same as A</code>) means the instrument does not change in that scene.</p>
+<p><strong>Scenes &amp; sounds</strong> (in the <code>⋯</code> menu) is the whole preset on one sheet: one row per instrument, one column per scene. Each cell is the sound that instrument plays in that scene, with a name you choose — <em>Whisper Clean</em>, <em>Clean Low</em>, <em>Glitch Haze</em>. A cell that reads <code>same as A</code> means the instrument does not change from the scene before.</p>
 <p>These names are not decoration. They are what the band reads on the Live screen, on their phones and in the arrangement: the singer sees <em>Dream</em>, not &quot;compressor on, reverb 30 %&quot;. The row at the bottom shows exactly what the Live screen will show.</p>
 <h2 id="s4">Saving</h2>
 <ul><li><strong>A preset saves itself.</strong> Every change is kept as you make it; the top bar of the Designer says <code>✓ saved</code>. There is no save button to forget before the gig.</li><li><strong>A new preset is not kept until it has a name</strong>: it shows <code>● not saved</code>, and <code>⋯ ▸ Name &amp; save</code> (the <code>⋯</code> button at the top right) keeps it.</li><li><strong><code>⋯ ▸ ⧉ Duplicate</code></strong> makes a copy to try something without touching the original.</li></ul>

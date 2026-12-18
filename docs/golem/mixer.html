@@ -16,8 +16,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0d0f12">
-  <link rel="icon" href="../../golem-app/60b5277/favicon.ico">
-  <link rel="stylesheet" href="../../assets/site.css?v=577329ee8e">
+  <link rel="icon" href="../../golem-app/69a1a79/favicon.ico">
+  <link rel="stylesheet" href="../../assets/site.css?v=427cca3a0c">
   <script data-goatcounter="https://golem.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -86,16 +86,17 @@
 <p>The mixer balances what leaves the golem: each instrument, the backing tracks, the samples, the drum machine, the looper and the click. It is the last stage before your sound card — after your presets, after your scenes.</p>
 <h2 id="s1">Output trims</h2>
 <figure class="doc-screen" id="panel-mx" data-panel='{&quot;example&quot;: &quot;golem-rising-mixer&quot;, &quot;halo&quot;: &quot;live.mixer&quot;, &quot;id&quot;: &quot;mx&quot;}'><div class="gs-stage"></div><figcaption>The mixer on Golem Rising: the guitar, the players of the preset, the click.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
-<p>Open it from the Live screen&#x27;s toolbar (<strong>Mixer</strong>). There is one strip per source:</p>
+<p>Open it from the mixer button of the Live screen&#x27;s toolbar; <strong>Done</strong> closes it. There is one strip per source:</p>
 <ul><li><strong>each instrument plugged into the card</strong> — here <em>Guitar 1</em>, on <code>IN 1</code>;</li><li><strong>the players</strong> — <em>Backing</em>, <em>Sample</em>, <em>Drums</em>, <em>Looper</em>. A player the current preset does not have is greyed out, never removed: its level is kept for the next song that has it;</li><li><strong>the click</strong>, always there.</li></ul>
 <p>A song with a Standard adds a strip per part it plays (piano, bass, drums…); a looper adds one per loop.</p>
-<p><strong>A trim only attenuates.</strong> The top of the fader is <code>0</code> — the sound as your preset makes it — and you pull it down from there, to −60 dB. There is no boost: gain added right before the converter is how you clip. <code>MUTE</code> silences the strip.</p>
+<p><strong><code>0</code> is the line across the fader.</strong> At <code>0</code> the sound leaves as your preset makes it. Pull down to −60 dB (the very bottom is silence), or push up a little, to +10 dB. Double tap a fader to bring it back to <code>0</code>. <code>MUTE</code> silences the strip (it then reads <code>MUTED</code>).</p>
 <p><strong>Trims belong to the golem, not to the song.</strong> Loading the next song never moves them: your balance stays the balance. They work with the rest of the rig, they replace nothing:</p>
 <ul><li>the <strong>scene level</strong> (each scene&#x27;s level per instrument, in the preset) still says how loud a part is;</li><li>the <strong>volume pedal</strong> is still a playing control, inside your chain;</li><li>the mixer sets how loud each source leaves, all evening.</li></ul>
 <p><strong>Linking strips.</strong> Each strip has a box under its fader, next to its level: tick two or more, drag one of their faders, and they all move together, keeping their gaps. Untick to free them; closing the mixer forgets the group.</p>
-<p><code>REC MIX FOLLOWS</code>: the recording of the processed sound follows the same trims. The DI recordings stay raw — the mixer never touches them.</p>
+<p><code>● REC MIX FOLLOWS</code>: the recording of the processed sound follows the same trims. The DI recordings stay raw — the mixer never touches them.</p>
 <h2 id="s2">Headphones and the PA</h2>
 <p>The header says where the mix goes: <code>→ OUT 1-2 · Monitors</code> on the reference rack. On a card with <strong>one output pair</strong> — a Volt 276, a Scarlett 2i2 — the headphone jack plays the same thing as the main outputs: one mix, for the room and for you.</p>
+<p><strong>The output rack.</strong> Under the strips, a row of units belongs to the output pair (<code>OUT 1-2 RACK</code>): <strong>Room EQ</strong>, <strong>Comp</strong>, <strong>Limit</strong>, <strong>Reverb</strong>, <strong>Delay</strong>. Tap a unit to open its sheet: On/Off, factory presets, your own (<strong>＋ Save as…</strong>), a few controls. The limiter is always on — it protects the card and your ears. Reverb and Delay are sends: the header&#x27;s <strong>Reverb sends</strong> and <strong>Delay sends</strong> turn the faders into how much each strip sends; the click stays dry. Then three quick keys: <strong>DIM −20</strong>, <strong>MONO</strong>, <strong>MUTE ALL</strong>. They are not kept: a restart releases them. The rack belongs to the card&#x27;s output, not to the song.</p>
 <p>On a card with more outputs, each pair is declared in Settings ▸ Gear ▸ Soundcard. Today one trim applies to all of them: a separate headphone mix per musician is not built yet. A digital console (an XR18, an X32) mixes better than the golem and has its own app; how the golem hands its sources over to one is not decided yet.</p>
       </div>
       <nav class="docs-pager" aria-label="Previous and next page"><a class="docs-pager__prev" href="../golem/live-screen.html"><small>Previous</small>The live screen</a><a class="docs-pager__next" href="../golem/health.html"><small>Next</small>Health: checks and fixes</a></nav>

@@ -1,11 +1,11 @@
 {
  "kind": "factory",
  "name": "factory",
- "commit": "60b5277c23666aa6910a3917d37eaa52879a6dde",
+ "commit": "69a1a7955067eadf1d486b0cc552828106727def",
  "catalog_version": 52,
- "made": "2026-11-27",
+ "made": "2026-12-18",
  "shell": {
-  "version": "v0.7.3-9-g60b5277c"
+  "version": "v0.7.5-47-g69a1a795"
  },
  "reads": [
   "/api/anim-packs",
@@ -32,6 +32,7 @@
   "/api/drums/kits",
   "/api/dx7",
   "/api/effects",
+  "/api/engine/switch",
   "/api/engines",
   "/api/factory/captures",
   "/api/factory/status",
@@ -296,7 +297,7 @@
   "golem-rising-designer": "dcfef0efa028f5ce",
   "golem-rising-amp-sheet": "ccb41c47e9f94fd8",
   "golem-rising-delay-sheet": "384724e9e6c9cbb7",
-  "golem-rising-scenes-sheet": "829c635936549bc5",
+  "golem-rising-scenes-sheet": "50e82e7bba8afd37",
   "golem-rising-scene-sheet": "6ca03993fb12c8db",
   "golem-rising-keys": "e684c4f5f2f8c014",
   "reference-controllers": "8f71852acc680138",
@@ -305,7 +306,7 @@
   "factory-patches": "1d57751807db8f14",
   "library-amps": "e39de672c93b66ae",
   "settings-mode": "a59cedeefd354917",
-  "reference-soundcard": "10851dbd867f6f40",
+  "reference-soundcard": "8cafa182808cb9ad",
   "reference-pedalboard": "c3a03f92bdaf5d85",
   "reference-drums": "ad7c44079215deae",
   "settings-mode-compare": "e24c4948630e13c7",
@@ -319,7 +320,7 @@
   "golem-rising-config": "47921d472da80967",
   "metal-for-all-drums": "dce17749ad5b35f4",
   "loop-station-live": "1ff142908cfa2d6e",
-  "golem-rising-mixer": "5a5e7893da3bc01b",
+  "golem-rising-mixer": "9fb03a740549e8b8",
   "golem-rising-assign": "26489317c2cc00e2",
   "golem-rising-rehearsal": "68ec27683b254098",
   "golem-rising-concert": "de9b044dfb11f94a",
@@ -2841,23 +2842,24 @@
   "seen": [
    "MPK Mini",
    "Nitro",
-   "Volt 276"
+   "Volt 276",
+   "fcb1010"
   ],
   "missing": [],
   "complete": true,
   "declared": {
-   "commit": "4cdf4951deba74b3872cb8f735f727b4ba671080",
-   "made": "2026-11-22",
-   "how": "assembled from the entries the maintainer's rack returned in earlier snapshots (the MPK on 2026-11-22, the Nitro on 2026-10-23, unbound then bound). To re-record with the hardware plugged when the Gear pages change shape: shape_warnings in SNAPSHOT.json says when."
+   "commit": "06e644ff",
+   "made": "2026-11-27",
+   "how": "recorded with the hardware plugged, one pass per USB device, merged by tools/shell_overlay.py --record-rack"
   }
  },
  "reference_kit": [
   {
    "what": "the reference rack: Universal Audio Volt 276 (FCB1010 UnO2 on its MIDI port), AKAI MPK Mini Mk II, Alesis Nitro — both USB devices plugged together",
    "recorded": {
-    "commit": "4cdf4951deba74b3872cb8f735f727b4ba671080",
-    "made": "2026-11-22",
-    "how": "assembled from the entries the maintainer's rack returned in earlier snapshots (the MPK on 2026-11-22, the Nitro on 2026-10-23, unbound then bound). To re-record with the hardware plugged when the Gear pages change shape: shape_warnings in SNAPSHOT.json says when."
+    "commit": "06e644ff",
+    "made": "2026-11-27",
+    "how": "recorded with the hardware plugged, one pass per USB device, merged by tools/shell_overlay.py --record-rack"
    },
    "reads": [
     "/api/cards",
@@ -2986,6 +2988,8 @@
   "#/songs/presets": [
    "/api/app-build",
    "/api/auth/whoami",
+   "/api/backing/asset/rs%3Af3f0252689f96910f01c81be0325855f/cover",
+   "/api/backing/asset/rs%3Af3f0252689f96910f01c81be0325855f/photo",
    "/api/cpu/estimate-many?ids=factory-bass-lab,factory-jazz-club,factory-hero-instrumental,factory-blues-ballad,factory-groove-metal,factory-nu-metal-eight,factory-pop-rock,factory-glass-ambient,factory-texas-blues,factory-loop-indie,factory-funk-rock,factory-ambient-djent,factory-fuzz-grunge",
    "/api/cpu/estimate-many?ids=factory-jazz-club,factory-texas-blues,factory-blues-ballad,factory-ambient-djent,factory-hero-instrumental,factory-groove-metal,factory-glass-ambient,factory-loop-indie,factory-fuzz-grunge,factory-funk-rock,factory-pop-rock,factory-bass-lab,factory-nu-metal-eight",
    "/api/effects",
@@ -3269,6 +3273,7 @@
   "#/system/engines/audio": [
    "/api/app-build",
    "/api/auth/whoami",
+   "/api/engine/switch",
    "/api/engines",
    "/api/factory/captures",
    "/api/system/update"
@@ -3297,6 +3302,7 @@
    "/api/factory/visibility",
    "/api/patches",
    "/api/preview/batch",
+   "/api/preview/refs",
    "/api/system/update"
   ],
   "#/system/connect/wifi": [
@@ -3322,6 +3328,7 @@
   "#/system/connect/golemfm": [
    "/api/app-build",
    "/api/auth/whoami",
+   "/api/band",
    "/api/connect",
    "/api/connect/where",
    "/api/diag",
@@ -6294,6 +6301,7 @@
   "/api/drums/kits",
   "/api/dx7",
   "/api/effects",
+  "/api/engine/switch",
   "/api/engines",
   "/api/factory/captures",
   "/api/factory/status",

@@ -106,3 +106,11 @@
 }
 .fx-card__links a:hover { border-color: var(--text-primary); color: var(--text-primary); }
 .fx-bw .fx-card__links a { border-color: #2a2a30; }
+
+/* La scène du film derrière le haut de page (2026-12-02) : le golem et son
+   pédalier, à droite, fondus dans la page par un masque — le traitement de
+   /faq. Posée sur la page entière (pleine largeur), pas sur la section
+   centrée, pour ne laisser aucun bord net sur un grand écran. */
+.ph.fx { position: relative; isolation: isolate; }
+.ph.fx::before { content: ''; position: absolute; top: 0; right: 0; z-index: -1; width: min(58%, 1040px); height: clamp(420px, 38vw, 580px); background: url('/landing/illus/fx.webp') 78% 45% / cover no-repeat; -webkit-mask-image: linear-gradient(90deg, #0000 0%, #000 55%), linear-gradient(0deg, #0000 0%, #000 38%); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, #0000 0%, #000 55%), linear-gradient(0deg, #0000 0%, #000 38%); mask-composite: intersect; pointer-events: none; }
+@media (max-width: 900px) { .ph.fx::before { width: 100%; opacity: 0.22; } }

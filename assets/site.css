@@ -445,4 +445,10 @@ h1, h2, h3 { line-height: var(--lh-tight); }
 @media (max-width: 760px) { .demo.fx { padding-inline: var(--space-4); } }
 .fx .fx-sec { margin-top: var(--space-12); }
 .fx .fx-hero { padding-top: var(--space-6); }
+/* Le grand titre en deux couleurs, comme sur golem.fm : la gothique de la vitrine, la fin dans la
+   couleur de la page (le bleu des effets). */
+.fx { --sect-fx: #3d9be9; }
+.fx .fx-hero h1 { font-family: 'Grenze Gotisch Variable', 'Grenze Gotisch', Georgia, serif; font-weight: 900;
+  font-size: clamp(48px, 7vw, 104px); line-height: 0.9; letter-spacing: 0; text-wrap: balance; max-width: none; }
+.fx .fx-hero h1 em { display: block; font-style: normal; color: var(--sect-fx); }
 .fx-lede a { color: var(--text-primary); }

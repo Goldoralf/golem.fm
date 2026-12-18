@@ -15,12 +15,12 @@
    "title": "Playing is safe. One thing to look at.",
    "bad": 0,
    "warn": 1,
-   "at": 1795794109.209
+   "at": 1797615762.891
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1795793880.577,
+   "skipped_at": 1797615534.109,
    "verdict": null
   },
   "display": {
@@ -49,7 +49,7 @@
    "in3": 0.0
   },
   "clip": {},
-  "tempo": 120,
+  "tempo": 132,
   "stomps": {
    "6": true,
    "7": false,
@@ -66,6 +66,9 @@
   },
   "live_lock": false,
   "latency_ms": null,
+  "latency_source": null,
+  "latency_split": null,
+  "latency_period": null,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -76,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1795794102,
+   "t": 1797615755,
    "issues": [],
-   "ok": true,
-   "checked": 0
+   "checked": 0,
+   "ok": true
   },
   "rig_unmounted": [
    {
@@ -235,7 +238,8 @@
      "nth": 1,
      "label": "Guitar",
      "icon": "🎸",
-     "name": "Guitar 1"
+     "name": "Guitar 1",
+     "title": "Guitar 1"
     },
     {
      "ch": "2",
@@ -433,17 +437,18 @@
   "perf": {
    "recording": false,
    "file": "",
-   "started_at": ""
+   "started_at": "",
+   "started_epoch_ms": null
   },
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 53543948288,
+   "free": 31956860928,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 33016,
+   "seconds": 18025,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -483,22 +488,22 @@
    ],
    "events": [
     {
-     "at": "2026-10-23T01:20:17",
-     "ev": "plug",
-     "name": "Alesis‭ Alesis Nitro",
-     "kind": "drums",
-     "label": "drum module — Alesis Nitro"
-    },
-    {
-     "at": "2026-11-22T00:20:20",
+     "at": "2026-11-27T20:10:43",
      "ev": "plug",
      "name": "AKAI MPK Mini Mk II",
      "kind": "unknown",
      "label": "unknown MIDI device"
+    },
+    {
+     "at": "2026-11-27T19:58:37",
+     "ev": "plug",
+     "name": "Alesis‭ Alesis Nitro",
+     "kind": "drums",
+     "label": "drum module — Alesis Nitro"
     }
    ]
   },
-  "updated": 1795794112.970503,
+  "updated": 1797615765.1931884,
   "profile": "desktop",
   "ui": {
    "windows": 0,
@@ -604,8 +609,8 @@
         "A": true,
         "B": false,
         "C": false,
-        "D": false,
-        "E": false
+        "D": true,
+        "E": true
        }
       },
       {
@@ -1003,8 +1008,7 @@
         "name": "Scooped Wall",
         "blocks": {
          "boost": false,
-         "chorus": false,
-         "dly": false
+         "chorus": false
         },
         "params": {},
         "branches": {
@@ -1072,7 +1076,7 @@
         {
          "id": "x2-2",
          "label": "Randall Warhead X2",
-         "model": "382070",
+         "model": 381725,
          "params": {
           "input": 0,
           "output": 0
@@ -1186,7 +1190,11 @@
          "wah": false,
          "whammy": true
         },
-        "params": {},
+        "params": {
+         "whammy": {
+          "shift": 12
+         }
+        },
         "branches": {}
        },
        {
@@ -1996,7 +2004,6 @@
       "blocks": {
        "boost": false,
        "chorus": false,
-       "dly": false,
        "flange": false,
        "wah": false,
        "whammy": true,
@@ -2006,7 +2013,11 @@
        "scream": true,
        "room-4": true
       },
-      "params": {},
+      "params": {
+       "whammy": {
+        "shift": 12
+       }
+      },
       "branches": {
        "lane-b": {
         "mute": true
@@ -2043,7 +2054,6 @@
       "blocks": {
        "boost": false,
        "chorus": false,
-       "dly": false,
        "flange": false,
        "wah": true,
        "whammy": false,

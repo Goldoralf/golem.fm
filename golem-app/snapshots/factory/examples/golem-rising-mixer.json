@@ -15,12 +15,12 @@
    "title": "Playing is safe. One thing to look at.",
    "bad": 0,
    "warn": 1,
-   "at": 1795794119.381
+   "at": 1797615773.101
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1795793880.577,
+   "skipped_at": 1797615534.109,
    "verdict": null
   },
   "display": {
@@ -66,6 +66,9 @@
   },
   "live_lock": false,
   "latency_ms": null,
+  "latency_source": null,
+  "latency_split": null,
+  "latency_period": null,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -76,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1795794120,
+   "t": 1797615765,
    "issues": [],
-   "ok": true,
-   "checked": 0
+   "checked": 0,
+   "ok": true
   },
   "rig_unmounted": [
    {
@@ -131,7 +134,7 @@
    "slots": [],
    "len": 0.0,
    "pos": 0.0,
-   "t": 1795794113.4727938,
+   "t": 1797615765.866192,
    "countin": null
   },
   "backing": {
@@ -358,7 +361,8 @@
      "nth": 1,
      "label": "Guitar",
      "icon": "🎸",
-     "name": "Guitar 1"
+     "name": "Guitar 1",
+     "title": "Guitar 1"
     },
     {
      "ch": "2",
@@ -477,17 +481,18 @@
   "perf": {
    "recording": false,
    "file": "",
-   "started_at": ""
+   "started_at": "",
+   "started_epoch_ms": null
   },
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 53540347904,
+   "free": 31955869696,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 33014,
+   "seconds": 18024,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -527,22 +532,22 @@
    ],
    "events": [
     {
-     "at": "2026-10-23T01:20:17",
-     "ev": "plug",
-     "name": "Alesis‭ Alesis Nitro",
-     "kind": "drums",
-     "label": "drum module — Alesis Nitro"
-    },
-    {
-     "at": "2026-11-22T00:20:20",
+     "at": "2026-11-27T20:10:43",
      "ev": "plug",
      "name": "AKAI MPK Mini Mk II",
      "kind": "unknown",
      "label": "unknown MIDI device"
+    },
+    {
+     "at": "2026-11-27T19:58:37",
+     "ev": "plug",
+     "name": "Alesis‭ Alesis Nitro",
+     "kind": "drums",
+     "label": "drum module — Alesis Nitro"
     }
    ]
   },
-  "updated": 1795794120.4756806,
+  "updated": 1797615773.642496,
   "profile": "desktop",
   "ui": {
    "windows": 0,
@@ -731,7 +736,644 @@
     }
    ],
    "db_min": -60.0,
-   "db_max": 0.0
+   "db_max": 10.0,
+   "rack": {
+    "dests": [
+     {
+      "pair": "1-2",
+      "key": "unknown:1-2",
+      "label": "OUT 1-2",
+      "role": "Monitors",
+      "console": false,
+      "units": {
+       "eq": {
+        "unit": "eq",
+        "on": false,
+        "preset": "flat",
+        "preset_name": "Flat",
+        "v": {
+         "low_cut": "off",
+         "tilt": 0.0,
+         "boom": 0.0
+        },
+        "modified": false,
+        "available": true,
+        "locked": false
+       },
+       "comp": {
+        "unit": "comp",
+        "on": false,
+        "preset": "gentle-glue",
+        "preset_name": "Gentle glue",
+        "v": {
+         "amount": 2.0,
+         "speed": "slow",
+         "makeup": "auto"
+        },
+        "modified": false,
+        "available": true,
+        "locked": false
+       },
+       "lim": {
+        "unit": "lim",
+        "on": true,
+        "preset": "standard",
+        "preset_name": "Standard −1 dB",
+        "v": {
+         "ceiling": -1
+        },
+        "modified": false,
+        "available": true,
+        "locked": true
+       },
+       "reverb": {
+        "unit": "reverb",
+        "on": false,
+        "preset": "room",
+        "preset_name": "Room",
+        "v": {
+         "character": "room",
+         "decay": 1.2,
+         "predelay": 20,
+         "tone": 45,
+         "return": -8.0
+        },
+        "modified": false,
+        "available": true,
+        "locked": false
+       },
+       "delay": {
+        "unit": "delay",
+        "on": false,
+        "preset": "slap",
+        "preset_name": "Slap",
+        "v": {
+         "time": "slap",
+         "repeats": 10,
+         "tone": 45,
+         "pingpong": false,
+         "duck": 0,
+         "tape": false,
+         "return": -14.0
+        },
+        "modified": false,
+        "available": true,
+        "locked": false
+       }
+      }
+     }
+    ],
+    "controls": {
+     "eq": [
+      {
+       "id": "low_cut",
+       "label": "Low cut",
+       "kind": "enum",
+       "options": [
+        "off",
+        "60",
+        "80",
+        "120"
+       ],
+       "labels": [
+        "Off",
+        "60",
+        "80",
+        "120"
+       ]
+      },
+      {
+       "id": "tilt",
+       "label": "Tilt",
+       "kind": "float",
+       "min": -6,
+       "max": 6,
+       "step": 0.5,
+       "unit": "dB",
+       "hint": "<redacted>"
+      },
+      {
+       "id": "boom",
+       "label": "Boom",
+       "kind": "float",
+       "min": -9,
+       "max": 0,
+       "step": 0.5,
+       "unit": "dB"
+      }
+     ],
+     "comp": [
+      {
+       "id": "amount",
+       "label": "Amount",
+       "kind": "float",
+       "min": 0,
+       "max": 6,
+       "step": 0.5,
+       "unit": "dB"
+      },
+      {
+       "id": "speed",
+       "label": "Speed",
+       "kind": "enum",
+       "options": [
+        "slow",
+        "medium",
+        "fast"
+       ],
+       "labels": [
+        "Slow",
+        "Medium",
+        "Fast"
+       ]
+      },
+      {
+       "id": "makeup",
+       "label": "Makeup",
+       "kind": "float",
+       "min": 0,
+       "max": 6,
+       "step": 0.5,
+       "unit": "dB",
+       "auto": true
+      }
+     ],
+     "lim": [
+      {
+       "id": "ceiling",
+       "label": "Ceiling",
+       "kind": "enum",
+       "options": [
+        -1,
+        -3,
+        -6
+       ],
+       "labels": [
+        "−1",
+        "−3",
+        "−6 dB"
+       ]
+      }
+     ],
+     "reverb": [
+      {
+       "id": "character",
+       "label": "Character",
+       "kind": "enum",
+       "options": [
+        "ambience",
+        "room",
+        "studio",
+        "hall",
+        "plate",
+        "spring"
+       ],
+       "labels": [
+        "Ambience",
+        "Room",
+        "Studio",
+        "Hall",
+        "Plate",
+        "Spring"
+       ]
+      },
+      {
+       "id": "decay",
+       "label": "Decay",
+       "kind": "float",
+       "min": 0.3,
+       "max": 6,
+       "step": 0.1,
+       "unit": "s"
+      },
+      {
+       "id": "predelay",
+       "label": "Pre-delay",
+       "kind": "float",
+       "min": 0,
+       "max": 100,
+       "step": 5,
+       "unit": "ms"
+      },
+      {
+       "id": "tone",
+       "label": "Tone",
+       "kind": "float",
+       "min": 0,
+       "max": 100,
+       "step": 5,
+       "unit": "",
+       "hint": "<redacted>"
+      },
+      {
+       "id": "return",
+       "label": "Return",
+       "kind": "float",
+       "min": -60,
+       "max": 6,
+       "step": 0.5,
+       "unit": "dB"
+      }
+     ],
+     "delay": [
+      {
+       "id": "time",
+       "label": "Time",
+       "kind": "enum",
+       "options": [
+        "slap",
+        "doubler",
+        "1/4",
+        "1/8.",
+        "1/8"
+       ],
+       "labels": [
+        "Slap",
+        "Doubler",
+        "1/4",
+        "1/8 ·",
+        "1/8"
+       ]
+      },
+      {
+       "id": "repeats",
+       "label": "Repeats",
+       "kind": "float",
+       "min": 0,
+       "max": 90,
+       "step": 5,
+       "unit": "%"
+      },
+      {
+       "id": "tone",
+       "label": "Tone",
+       "kind": "float",
+       "min": 0,
+       "max": 100,
+       "step": 5,
+       "unit": "",
+       "hint": "<redacted>"
+      },
+      {
+       "id": "pingpong",
+       "label": "Ping-pong",
+       "kind": "bool"
+      },
+      {
+       "id": "duck",
+       "label": "Ducking",
+       "kind": "float",
+       "min": 0,
+       "max": 12,
+       "step": 1,
+       "unit": "dB"
+      },
+      {
+       "id": "tape",
+       "label": "Tape",
+       "kind": "bool"
+      },
+      {
+       "id": "return",
+       "label": "Return",
+       "kind": "float",
+       "min": -60,
+       "max": 6,
+       "step": 0.5,
+       "unit": "dB"
+      }
+     ]
+    },
+    "labels": {
+     "eq": "Room EQ",
+     "comp": "Comp",
+     "lim": "Limiter",
+     "reverb": "Reverb",
+     "delay": "Delay"
+    },
+    "presets": {
+     "eq": {
+      "factory": [
+       {
+        "id": "flat",
+        "name": "Flat",
+        "v": {
+         "low_cut": "off",
+         "tilt": 0,
+         "boom": 0
+        }
+       },
+       {
+        "id": "small-room",
+        "name": "Small room",
+        "v": {
+         "low_cut": "80",
+         "tilt": -1,
+         "boom": -2
+        }
+       },
+       {
+        "id": "boomy-room",
+        "name": "Boomy room",
+        "v": {
+         "low_cut": "120",
+         "tilt": 0,
+         "boom": -6
+        }
+       },
+       {
+        "id": "headphones",
+        "name": "Headphones",
+        "v": {
+         "low_cut": "off",
+         "tilt": -1,
+         "boom": 0
+        }
+       },
+       {
+        "id": "bright-speakers",
+        "name": "Bright speakers",
+        "v": {
+         "low_cut": "60",
+         "tilt": -2.5,
+         "boom": 0
+        }
+       },
+       {
+        "id": "dark-speakers",
+        "name": "Dark speakers",
+        "v": {
+         "low_cut": "60",
+         "tilt": 2.5,
+         "boom": -1
+        }
+       }
+      ],
+      "mine": []
+     },
+     "comp": {
+      "factory": [
+       {
+        "id": "gentle-glue",
+        "name": "Gentle glue",
+        "v": {
+         "amount": 2,
+         "speed": "slow",
+         "makeup": "auto"
+        }
+       },
+       {
+        "id": "duo-backing",
+        "name": "Duo on backing",
+        "v": {
+         "amount": 3,
+         "speed": "medium",
+         "makeup": "auto"
+        }
+       },
+       {
+        "id": "acoustic-set",
+        "name": "Acoustic set",
+        "v": {
+         "amount": 4,
+         "speed": "fast",
+         "makeup": "auto"
+        }
+       }
+      ],
+      "mine": []
+     },
+     "lim": {
+      "factory": [
+       {
+        "id": "standard",
+        "name": "Standard −1 dB",
+        "v": {
+         "ceiling": -1
+        }
+       },
+       {
+        "id": "cautious",
+        "name": "Cautious −3 dB",
+        "v": {
+         "ceiling": -3
+        }
+       },
+       {
+        "id": "quiet-room",
+        "name": "Quiet room −6 dB",
+        "v": {
+         "ceiling": -6
+        }
+       }
+      ],
+      "mine": []
+     },
+     "reverb": {
+      "factory": [
+       {
+        "id": "ambience",
+        "name": "Ambience",
+        "v": {
+         "character": "ambience",
+         "decay": 0.6,
+         "predelay": 0,
+         "tone": 55,
+         "return": -10
+        }
+       },
+       {
+        "id": "room",
+        "name": "Room",
+        "v": {
+         "character": "room",
+         "decay": 1.2,
+         "predelay": 20,
+         "tone": 45,
+         "return": -8
+        }
+       },
+       {
+        "id": "studio",
+        "name": "Studio",
+        "v": {
+         "character": "studio",
+         "decay": 1.0,
+         "predelay": 15,
+         "tone": 50,
+         "return": -10
+        }
+       },
+       {
+        "id": "hall",
+        "name": "Hall",
+        "v": {
+         "character": "hall",
+         "decay": 2.4,
+         "predelay": 30,
+         "tone": 40,
+         "return": -10
+        }
+       },
+       {
+        "id": "plate",
+        "name": "Plate",
+        "v": {
+         "character": "plate",
+         "decay": 1.8,
+         "predelay": 10,
+         "tone": 60,
+         "return": -10
+        }
+       },
+       {
+        "id": "spring",
+        "name": "Spring",
+        "v": {
+         "character": "spring",
+         "decay": 1.6,
+         "predelay": 0,
+         "tone": 50,
+         "return": -12
+        }
+       }
+      ],
+      "mine": []
+     },
+     "delay": {
+      "factory": [
+       {
+        "id": "slap",
+        "name": "Slap",
+        "v": {
+         "time": "slap",
+         "repeats": 10,
+         "tone": 45,
+         "pingpong": false,
+         "duck": 0,
+         "tape": false,
+         "return": -14
+        }
+       },
+       {
+        "id": "doubler",
+        "name": "Doubler",
+        "v": {
+         "time": "doubler",
+         "repeats": 0,
+         "tone": 60,
+         "pingpong": false,
+         "duck": 0,
+         "tape": false,
+         "return": -12
+        }
+       },
+       {
+        "id": "quarter",
+        "name": "Quarter",
+        "v": {
+         "time": "1/4",
+         "repeats": 30,
+         "tone": 40,
+         "pingpong": false,
+         "duck": 6,
+         "tape": false,
+         "return": -16
+        }
+       },
+       {
+        "id": "dotted-eighth",
+        "name": "Dotted eighth",
+        "v": {
+         "time": "1/8.",
+         "repeats": 35,
+         "tone": 45,
+         "pingpong": false,
+         "duck": 6,
+         "tape": false,
+         "return": -16
+        }
+       },
+       {
+        "id": "ping-pong",
+        "name": "Ping-pong",
+        "v": {
+         "time": "1/8",
+         "repeats": 35,
+         "tone": 50,
+         "pingpong": true,
+         "duck": 6,
+         "tape": false,
+         "return": -16
+        }
+       },
+       {
+        "id": "tape-echo",
+        "name": "Tape echo",
+        "v": {
+         "time": "1/4",
+         "repeats": 40,
+         "tone": 30,
+         "pingpong": false,
+         "duck": 0,
+         "tape": true,
+         "return": -15
+        }
+       }
+      ],
+      "mine": []
+     }
+    },
+    "live": {
+     "dim": false,
+     "mono": false,
+     "mute_all": false
+    },
+    "never_sent": [
+     "click"
+    ],
+    "telemetry": {
+     "1-2": {
+      "gr": 0.0,
+      "gr_max": 0.0,
+      "busy": 0.0,
+      "warn": false
+     }
+    }
+   },
+   "sends": {
+    "in1": {
+     "reverb": -12.0,
+     "delay": -18.0
+    },
+    "backing": {
+     "reverb": -60.0,
+     "delay": -60.0
+    },
+    "sample": {
+     "reverb": -60.0,
+     "delay": -60.0
+    },
+    "drums": {
+     "reverb": -20.0,
+     "delay": -60.0
+    },
+    "looper": {
+     "reverb": -60.0,
+     "delay": -60.0
+    },
+    "click": {}
+   }
+  },
+  "/api/mixer/meter": {
+   "telemetry": {
+    "1-2": {
+     "gr": 0.0,
+     "gr_max": 0.0,
+     "busy": 0.0,
+     "warn": false
+    }
+   }
   }
  },
  "anchors": [
@@ -769,5 +1411,5 @@
   "live.tool.mixer",
   "live.tool.view"
  ],
- "screen": "5a5e7893da3bc01b"
+ "screen": "9fb03a740549e8b8"
 }

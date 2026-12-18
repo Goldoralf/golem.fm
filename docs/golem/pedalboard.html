@@ -16,8 +16,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0d0f12">
-  <link rel="icon" href="../../golem-app/60b5277/favicon.ico">
-  <link rel="stylesheet" href="../../assets/site.css?v=577329ee8e">
+  <link rel="icon" href="../../golem-app/69a1a79/favicon.ico">
+  <link rel="stylesheet" href="../../assets/site.css?v=427cca3a0c">
   <script data-goatcounter="https://golem.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -108,7 +108,7 @@
 <h2 id="s4">Flashing the FCB1010 UnO2</h2>
 <figure class="doc-screen" id="panel-fcb" data-panel='{&quot;example&quot;: &quot;reference-pedalboard&quot;, &quot;id&quot;: &quot;fcb&quot;}'><div class="gs-stage"></div><figcaption>Settings ▸ Gear ▸ Pedalboard on the reference rack.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
 <p>The UnO2 chip keeps its own memory of what each switch sends. The golem writes it for you — that is <em>flashing</em>.</p>
-<ul><li><strong>The pedalboard is recognised, not declared.</strong> The golem asks the chip who it is: a recognised FCB1010 reads <code>● MEASURED</code>, with its firmware and when it was last heard. With no pedalboard answering, as on this screen, the page says <code>unknown pedalboard</code> and lets you choose one by hand.</li></ul>
+<ul><li><strong>The pedalboard is recognised, not declared.</strong> The golem asks the chip who it is: a recognised FCB1010 reads <code>● MEASURED</code>, with its firmware and when it was last heard. With no pedalboard answering, as on this screen, the page says <code>unknown pedalboard</code> and <code>○ NONE SELECTED</code>: pick yours by hand (⋯), or plug it in and tap <strong>Detect</strong>.</li></ul>
 <p class="doc-step"><button type="button" class="doc-step__show" data-step='{&quot;of&quot;: &quot;fcb&quot;, &quot;halo&quot;: &quot;tab.gear&quot;}'>Show me</button></p>
 <ul><li><strong>What each switch sends</strong> is on the page: scenes A–E on CC 20 to 24, stomps on CC 30 to 34, the two pedals on CC 7 and CC 11, all on MIDI channel 2.</li><li><strong>The pedal roles</strong> — Volume or Effect — are set here, under each pedal. No flashing needed.</li></ul>
 <p><strong>To flash</strong>, from <strong>Set up</strong>:</p>
