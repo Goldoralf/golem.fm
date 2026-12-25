@@ -1,11 +1,11 @@
 {
  "kind": "factory",
  "name": "factory",
- "commit": "69a1a7955067eadf1d486b0cc552828106727def",
- "catalog_version": 52,
- "made": "2026-12-18",
+ "commit": "98e9c4b8ad5e512999ab0bf72c93912d3bea5674",
+ "catalog_version": 55,
+ "made": "2026-12-25",
  "shell": {
-  "version": "v0.7.5-47-g69a1a795"
+  "version": "v0.7.6-14-g98e9c4b8"
  },
  "reads": [
   "/api/anim-packs",
@@ -296,13 +296,13 @@
   "golem-rising-live": "f222fec232a8c35c",
   "golem-rising-designer": "dcfef0efa028f5ce",
   "golem-rising-amp-sheet": "ccb41c47e9f94fd8",
-  "golem-rising-delay-sheet": "384724e9e6c9cbb7",
+  "golem-rising-delay-sheet": "b6810890a8f380a9",
   "golem-rising-scenes-sheet": "50e82e7bba8afd37",
   "golem-rising-scene-sheet": "6ca03993fb12c8db",
   "golem-rising-keys": "e684c4f5f2f8c014",
   "reference-controllers": "8f71852acc680138",
-  "golem-rising-delay-presets": "384724e9e6c9cbb7",
-  "golem-rising-delay-assign": "ce5efa1f249f1b5f",
+  "golem-rising-delay-presets": "b6810890a8f380a9",
+  "golem-rising-delay-assign": "860f37472a90310d",
   "factory-patches": "1d57751807db8f14",
   "library-amps": "e39de672c93b66ae",
   "settings-mode": "a59cedeefd354917",
@@ -331,7 +331,7 @@
   "golem-rising-setlist-picker": "2b3567c23232ac82",
   "golem-rising-part-sheet": "5253f6080b6b99a0",
   "golem-rising-rehearsal-chorus": "51d6d8ba5c5f3874",
-  "factory-health": "a6460529decbdca1",
+  "factory-health": "1eccfa95f6131637",
   "factory-storage": "365a2b4867c1b992",
   "factory-backups": "c90675f1ef39ab80",
   "factory-standards": "cc24af8e796df6ec",
@@ -614,6 +614,10 @@
    "file": "media/library/previews/block-factory-blues-ballad/10/drums.opus",
    "type": "audio/ogg"
   },
+  "/library/previews/block-factory-blues-ballad/10/standard.opus": {
+   "file": "media/library/previews/block-factory-blues-ballad/10/standard.opus",
+   "type": "audio/ogg"
+  },
   "/library/previews/block-factory-funk-rock/10/drums.opus": {
    "file": "media/library/previews/block-factory-funk-rock/10/drums.opus",
    "type": "audio/ogg"
@@ -650,8 +654,16 @@
    "file": "media/library/previews/block-factory-texas-blues/10/drums.opus",
    "type": "audio/ogg"
   },
+  "/library/previews/block-factory-texas-blues/10/standard.opus": {
+   "file": "media/library/previews/block-factory-texas-blues/10/standard.opus",
+   "type": "audio/ogg"
+  },
   "/library/previews/block-patch-factory-bass-blues-round/10/drums.opus": {
    "file": "media/library/previews/block-patch-factory-bass-blues-round/10/drums.opus",
+   "type": "audio/ogg"
+  },
+  "/library/previews/block-patch-factory-bass-blues-round/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-bass-blues-round/10/standard.opus",
    "type": "audio/ogg"
   },
   "/library/previews/block-patch-factory-bass-funk-slap/10/drums.opus": {
@@ -690,12 +702,20 @@
    "file": "media/library/previews/block-patch-factory-bass-upright-jazz/10/drums.opus",
    "type": "audio/ogg"
   },
+  "/library/previews/block-patch-factory-bass-upright-jazz/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-bass-upright-jazz/10/standard.opus",
+   "type": "audio/ogg"
+  },
   "/library/previews/block-patch-factory-drums-jazz-brushes/10/standard.opus": {
    "file": "media/library/previews/block-patch-factory-drums-jazz-brushes/10/standard.opus",
    "type": "audio/ogg"
   },
   "/library/previews/block-patch-factory-drums-studio-rock/10/standard.opus": {
    "file": "media/library/previews/block-patch-factory-drums-studio-rock/10/standard.opus",
+   "type": "audio/ogg"
+  },
+  "/library/previews/block-patch-factory-drums-vintage-rock/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-drums-vintage-rock/10/standard.opus",
    "type": "audio/ogg"
   },
   "/library/previews/block-patch-factory-guitar-ambient-djent/10/drums.opus": {
@@ -726,12 +746,20 @@
    "file": "media/library/previews/block-patch-factory-guitar-groove-metal/10/drums.opus",
    "type": "audio/ogg"
   },
+  "/library/previews/block-patch-factory-guitar-gypsy-acoustic/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-guitar-gypsy-acoustic/10/standard.opus",
+   "type": "audio/ogg"
+  },
   "/library/previews/block-patch-factory-guitar-hero-lead/10/drums.opus": {
    "file": "media/library/previews/block-patch-factory-guitar-hero-lead/10/drums.opus",
    "type": "audio/ogg"
   },
   "/library/previews/block-patch-factory-guitar-jazz-box/10/drums.opus": {
    "file": "media/library/previews/block-patch-factory-guitar-jazz-box/10/drums.opus",
+   "type": "audio/ogg"
+  },
+  "/library/previews/block-patch-factory-guitar-jazz-box/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-guitar-jazz-box/10/standard.opus",
    "type": "audio/ogg"
   },
   "/library/previews/block-patch-factory-guitar-loop-indie/10/drums.opus": {
@@ -750,12 +778,24 @@
    "file": "media/library/previews/block-patch-factory-guitar-texas-shuffle/10/drums.opus",
    "type": "audio/ogg"
   },
+  "/library/previews/block-patch-factory-guitar-texas-shuffle/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-guitar-texas-shuffle/10/standard.opus",
+   "type": "audio/ogg"
+  },
   "/library/previews/block-patch-factory-guitar-wailing-blues/10/drums.opus": {
    "file": "media/library/previews/block-patch-factory-guitar-wailing-blues/10/drums.opus",
    "type": "audio/ogg"
   },
+  "/library/previews/block-patch-factory-guitar-wailing-blues/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-guitar-wailing-blues/10/standard.opus",
+   "type": "audio/ogg"
+  },
   "/library/previews/block-patch-factory-keys-blues-organ/10/drums.opus": {
    "file": "media/library/previews/block-patch-factory-keys-blues-organ/10/drums.opus",
+   "type": "audio/ogg"
+  },
+  "/library/previews/block-patch-factory-keys-blues-organ/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-keys-blues-organ/10/standard.opus",
    "type": "audio/ogg"
   },
   "/library/previews/block-patch-factory-keys-cathedral-piano/10/drums.opus": {
@@ -800,6 +840,10 @@
   },
   "/library/previews/block-patch-factory-voice-blues-shout/10/drums.opus": {
    "file": "media/library/previews/block-patch-factory-voice-blues-shout/10/drums.opus",
+   "type": "audio/ogg"
+  },
+  "/library/previews/block-patch-factory-voice-blues-shout/10/standard.opus": {
+   "file": "media/library/previews/block-patch-factory-voice-blues-shout/10/standard.opus",
    "type": "audio/ogg"
   },
   "/library/previews/block-patch-factory-voice-crooner/10/drums.opus": {
@@ -890,176 +934,176 @@
    "file": "media/library/previews/kit-drums-red-zeppelin/rock.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-blues-round/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-blues-round/A.opus",
+  "/library/previews/patch-factory-bass-blues-round-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-blues-round-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-blues-round/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-blues-round/B.opus",
+  "/library/previews/patch-factory-bass-blues-round-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-blues-round-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-blues-round/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-blues-round/C.opus",
+  "/library/previews/patch-factory-bass-blues-round-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-blues-round-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-blues-round/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-blues-round/D.opus",
+  "/library/previews/patch-factory-bass-blues-round-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-blues-round-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-funk-slap/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-funk-slap/A.opus",
+  "/library/previews/patch-factory-bass-funk-slap-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-funk-slap-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-funk-slap/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-funk-slap/B.opus",
+  "/library/previews/patch-factory-bass-funk-slap-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-funk-slap-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-funk-slap/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-funk-slap/C.opus",
+  "/library/previews/patch-factory-bass-funk-slap-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-funk-slap-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-funk-slap/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-funk-slap/D.opus",
+  "/library/previews/patch-factory-bass-funk-slap-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-funk-slap-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-funk-slap/E.opus": {
-   "file": "media/library/previews/patch-factory-bass-funk-slap/E.opus",
+  "/library/previews/patch-factory-bass-funk-slap-in2/E.opus": {
+   "file": "media/library/previews/patch-factory-bass-funk-slap-in2/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-fuzz/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-fuzz/A.opus",
+  "/library/previews/patch-factory-bass-fuzz-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-fuzz-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-fuzz/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-fuzz/B.opus",
+  "/library/previews/patch-factory-bass-fuzz-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-fuzz-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-fuzz/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-fuzz/C.opus",
+  "/library/previews/patch-factory-bass-fuzz-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-fuzz-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-fuzz/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-fuzz/D.opus",
+  "/library/previews/patch-factory-bass-fuzz-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-fuzz-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-lab/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-lab/A.opus",
+  "/library/previews/patch-factory-bass-lab-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-lab-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-lab/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-lab/B.opus",
+  "/library/previews/patch-factory-bass-lab-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-lab-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-lab/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-lab/C.opus",
+  "/library/previews/patch-factory-bass-lab-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-lab-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-lab/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-lab/D.opus",
+  "/library/previews/patch-factory-bass-lab-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-lab-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-lab/E.opus": {
-   "file": "media/library/previews/patch-factory-bass-lab/E.opus",
+  "/library/previews/patch-factory-bass-lab-in2/E.opus": {
+   "file": "media/library/previews/patch-factory-bass-lab-in2/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-metal-grind/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-metal-grind/A.opus",
+  "/library/previews/patch-factory-bass-metal-grind-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-metal-grind-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-metal-grind/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-metal-grind/B.opus",
+  "/library/previews/patch-factory-bass-metal-grind-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-metal-grind-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-metal-grind/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-metal-grind/C.opus",
+  "/library/previews/patch-factory-bass-metal-grind-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-metal-grind-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-metal-grind/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-metal-grind/D.opus",
+  "/library/previews/patch-factory-bass-metal-grind-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-metal-grind-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-nu-low/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-nu-low/A.opus",
+  "/library/previews/patch-factory-bass-nu-low-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-nu-low-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-nu-low/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-nu-low/B.opus",
+  "/library/previews/patch-factory-bass-nu-low-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-nu-low-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-nu-low/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-nu-low/C.opus",
+  "/library/previews/patch-factory-bass-nu-low-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-nu-low-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-nu-low/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-nu-low/D.opus",
+  "/library/previews/patch-factory-bass-nu-low-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-nu-low-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-pop-pick/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-pop-pick/A.opus",
+  "/library/previews/patch-factory-bass-pop-pick-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-pop-pick-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-pop-pick/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-pop-pick/B.opus",
+  "/library/previews/patch-factory-bass-pop-pick-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-pop-pick-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-pop-pick/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-pop-pick/C.opus",
+  "/library/previews/patch-factory-bass-pop-pick-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-pop-pick-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-pop-pick/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-pop-pick/D.opus",
+  "/library/previews/patch-factory-bass-pop-pick-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-pop-pick-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-pop-pick/E.opus": {
-   "file": "media/library/previews/patch-factory-bass-pop-pick/E.opus",
+  "/library/previews/patch-factory-bass-pop-pick-in2/E.opus": {
+   "file": "media/library/previews/patch-factory-bass-pop-pick-in2/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-prog-biamp/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-prog-biamp/A.opus",
+  "/library/previews/patch-factory-bass-prog-biamp-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-prog-biamp-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-prog-biamp/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-prog-biamp/B.opus",
+  "/library/previews/patch-factory-bass-prog-biamp-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-prog-biamp-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-prog-biamp/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-prog-biamp/C.opus",
+  "/library/previews/patch-factory-bass-prog-biamp-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-prog-biamp-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-prog-biamp/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-prog-biamp/D.opus",
+  "/library/previews/patch-factory-bass-prog-biamp-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-prog-biamp-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-synth-ambient/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-synth-ambient/A.opus",
+  "/library/previews/patch-factory-bass-synth-ambient-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-synth-ambient-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-synth-ambient/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-synth-ambient/B.opus",
+  "/library/previews/patch-factory-bass-synth-ambient-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-synth-ambient-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-synth-ambient/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-synth-ambient/C.opus",
+  "/library/previews/patch-factory-bass-synth-ambient-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-synth-ambient-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-synth-ambient/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-synth-ambient/D.opus",
+  "/library/previews/patch-factory-bass-synth-ambient-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-synth-ambient-in2/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-upright-jazz/A.opus": {
-   "file": "media/library/previews/patch-factory-bass-upright-jazz/A.opus",
+  "/library/previews/patch-factory-bass-upright-jazz-in2/A.opus": {
+   "file": "media/library/previews/patch-factory-bass-upright-jazz-in2/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-upright-jazz/B.opus": {
-   "file": "media/library/previews/patch-factory-bass-upright-jazz/B.opus",
+  "/library/previews/patch-factory-bass-upright-jazz-in2/B.opus": {
+   "file": "media/library/previews/patch-factory-bass-upright-jazz-in2/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-upright-jazz/C.opus": {
-   "file": "media/library/previews/patch-factory-bass-upright-jazz/C.opus",
+  "/library/previews/patch-factory-bass-upright-jazz-in2/C.opus": {
+   "file": "media/library/previews/patch-factory-bass-upright-jazz-in2/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-bass-upright-jazz/D.opus": {
-   "file": "media/library/previews/patch-factory-bass-upright-jazz/D.opus",
+  "/library/previews/patch-factory-bass-upright-jazz-in2/D.opus": {
+   "file": "media/library/previews/patch-factory-bass-upright-jazz-in2/D.opus",
    "type": "audio/ogg"
   },
   "/library/previews/patch-factory-drums-jazz-brushes-ink/A.opus": {
@@ -1142,304 +1186,304 @@
    "file": "media/library/previews/patch-factory-drums-vintage-rock-ink/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-ambient-djent-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-ambient-djent-in2/A.opus",
+  "/library/previews/patch-factory-guitar-ambient-djent/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-ambient-djent/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-ambient-djent-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-ambient-djent-in2/B.opus",
+  "/library/previews/patch-factory-guitar-ambient-djent/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-ambient-djent/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-ambient-djent-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-ambient-djent-in2/C.opus",
+  "/library/previews/patch-factory-guitar-ambient-djent/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-ambient-djent/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-ambient-djent-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-ambient-djent-in2/D.opus",
+  "/library/previews/patch-factory-guitar-ambient-djent/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-ambient-djent/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-ambient-djent-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-ambient-djent-in2/E.opus",
+  "/library/previews/patch-factory-guitar-ambient-djent/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-ambient-djent/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-eight-string-nu-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-eight-string-nu-in2/A.opus",
+  "/library/previews/patch-factory-guitar-eight-string-nu/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-eight-string-nu/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-eight-string-nu-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-eight-string-nu-in2/B.opus",
+  "/library/previews/patch-factory-guitar-eight-string-nu/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-eight-string-nu/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-eight-string-nu-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-eight-string-nu-in2/C.opus",
+  "/library/previews/patch-factory-guitar-eight-string-nu/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-eight-string-nu/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-eight-string-nu-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-eight-string-nu-in2/D.opus",
+  "/library/previews/patch-factory-guitar-eight-string-nu/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-eight-string-nu/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-eight-string-nu-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-eight-string-nu-in2/E.opus",
+  "/library/previews/patch-factory-guitar-eight-string-nu/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-eight-string-nu/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-clean-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-clean-in2/A.opus",
+  "/library/previews/patch-factory-guitar-funk-clean/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-clean/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-clean-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-clean-in2/B.opus",
+  "/library/previews/patch-factory-guitar-funk-clean/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-clean/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-clean-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-clean-in2/C.opus",
+  "/library/previews/patch-factory-guitar-funk-clean/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-clean/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-clean-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-clean-in2/D.opus",
+  "/library/previews/patch-factory-guitar-funk-clean/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-clean/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-clean-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-clean-in2/E.opus",
+  "/library/previews/patch-factory-guitar-funk-clean/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-clean/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-drive-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-drive-in2/A.opus",
+  "/library/previews/patch-factory-guitar-funk-drive/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-drive/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-drive-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-drive-in2/B.opus",
+  "/library/previews/patch-factory-guitar-funk-drive/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-drive/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-drive-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-drive-in2/C.opus",
+  "/library/previews/patch-factory-guitar-funk-drive/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-drive/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-drive-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-drive-in2/D.opus",
+  "/library/previews/patch-factory-guitar-funk-drive/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-drive/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-funk-drive-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-funk-drive-in2/E.opus",
+  "/library/previews/patch-factory-guitar-funk-drive/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-funk-drive/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-fuzz-grunge-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge-in2/A.opus",
+  "/library/previews/patch-factory-guitar-fuzz-grunge/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-fuzz-grunge-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge-in2/B.opus",
+  "/library/previews/patch-factory-guitar-fuzz-grunge/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-fuzz-grunge-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge-in2/C.opus",
+  "/library/previews/patch-factory-guitar-fuzz-grunge/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-fuzz-grunge-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge-in2/D.opus",
+  "/library/previews/patch-factory-guitar-fuzz-grunge/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-fuzz-grunge-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge-in2/E.opus",
+  "/library/previews/patch-factory-guitar-fuzz-grunge/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-fuzz-grunge/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-glass-ambient-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-glass-ambient-in2/A.opus",
+  "/library/previews/patch-factory-guitar-glass-ambient/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-glass-ambient/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-glass-ambient-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-glass-ambient-in2/B.opus",
+  "/library/previews/patch-factory-guitar-glass-ambient/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-glass-ambient/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-glass-ambient-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-glass-ambient-in2/C.opus",
+  "/library/previews/patch-factory-guitar-glass-ambient/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-glass-ambient/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-glass-ambient-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-glass-ambient-in2/D.opus",
+  "/library/previews/patch-factory-guitar-glass-ambient/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-glass-ambient/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-glass-ambient-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-glass-ambient-in2/E.opus",
+  "/library/previews/patch-factory-guitar-glass-ambient/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-glass-ambient/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-groove-metal-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-groove-metal-in2/A.opus",
+  "/library/previews/patch-factory-guitar-groove-metal/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-groove-metal/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-groove-metal-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-groove-metal-in2/B.opus",
+  "/library/previews/patch-factory-guitar-groove-metal/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-groove-metal/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-groove-metal-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-groove-metal-in2/C.opus",
+  "/library/previews/patch-factory-guitar-groove-metal/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-groove-metal/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-groove-metal-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-groove-metal-in2/D.opus",
+  "/library/previews/patch-factory-guitar-groove-metal/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-groove-metal/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-groove-metal-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-groove-metal-in2/E.opus",
+  "/library/previews/patch-factory-guitar-groove-metal/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-groove-metal/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-gypsy-acoustic-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic-in2/A.opus",
+  "/library/previews/patch-factory-guitar-gypsy-acoustic/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-gypsy-acoustic-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic-in2/B.opus",
+  "/library/previews/patch-factory-guitar-gypsy-acoustic/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-gypsy-acoustic-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic-in2/C.opus",
+  "/library/previews/patch-factory-guitar-gypsy-acoustic/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-gypsy-acoustic-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic-in2/D.opus",
+  "/library/previews/patch-factory-guitar-gypsy-acoustic/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-gypsy-acoustic-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic-in2/E.opus",
+  "/library/previews/patch-factory-guitar-gypsy-acoustic/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-gypsy-acoustic/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-hero-lead-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-hero-lead-in2/A.opus",
+  "/library/previews/patch-factory-guitar-hero-lead/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-hero-lead/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-hero-lead-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-hero-lead-in2/B.opus",
+  "/library/previews/patch-factory-guitar-hero-lead/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-hero-lead/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-hero-lead-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-hero-lead-in2/C.opus",
+  "/library/previews/patch-factory-guitar-hero-lead/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-hero-lead/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-hero-lead-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-hero-lead-in2/D.opus",
+  "/library/previews/patch-factory-guitar-hero-lead/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-hero-lead/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-hero-lead-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-hero-lead-in2/E.opus",
+  "/library/previews/patch-factory-guitar-hero-lead/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-hero-lead/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-jazz-box-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-jazz-box-in2/A.opus",
+  "/library/previews/patch-factory-guitar-jazz-box/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-jazz-box/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-jazz-box-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-jazz-box-in2/B.opus",
+  "/library/previews/patch-factory-guitar-jazz-box/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-jazz-box/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-jazz-box-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-jazz-box-in2/C.opus",
+  "/library/previews/patch-factory-guitar-jazz-box/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-jazz-box/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-jazz-box-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-jazz-box-in2/D.opus",
+  "/library/previews/patch-factory-guitar-jazz-box/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-jazz-box/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-jazz-box-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-jazz-box-in2/E.opus",
+  "/library/previews/patch-factory-guitar-jazz-box/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-jazz-box/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-loop-indie-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-loop-indie-in2/A.opus",
+  "/library/previews/patch-factory-guitar-loop-indie/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-loop-indie/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-loop-indie-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-loop-indie-in2/B.opus",
+  "/library/previews/patch-factory-guitar-loop-indie/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-loop-indie/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-loop-indie-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-loop-indie-in2/C.opus",
+  "/library/previews/patch-factory-guitar-loop-indie/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-loop-indie/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-loop-indie-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-loop-indie-in2/D.opus",
+  "/library/previews/patch-factory-guitar-loop-indie/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-loop-indie/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-loop-indie-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-loop-indie-in2/E.opus",
+  "/library/previews/patch-factory-guitar-loop-indie/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-loop-indie/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-pop-chorus-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-pop-chorus-in2/A.opus",
+  "/library/previews/patch-factory-guitar-pop-chorus/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-pop-chorus/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-pop-chorus-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-pop-chorus-in2/B.opus",
+  "/library/previews/patch-factory-guitar-pop-chorus/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-pop-chorus/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-pop-chorus-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-pop-chorus-in2/C.opus",
+  "/library/previews/patch-factory-guitar-pop-chorus/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-pop-chorus/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-pop-chorus-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-pop-chorus-in2/D.opus",
+  "/library/previews/patch-factory-guitar-pop-chorus/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-pop-chorus/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-pop-chorus-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-pop-chorus-in2/E.opus",
+  "/library/previews/patch-factory-guitar-pop-chorus/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-pop-chorus/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-squeal-lead-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-squeal-lead-in2/A.opus",
+  "/library/previews/patch-factory-guitar-squeal-lead/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-squeal-lead/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-squeal-lead-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-squeal-lead-in2/B.opus",
+  "/library/previews/patch-factory-guitar-squeal-lead/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-squeal-lead/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-squeal-lead-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-squeal-lead-in2/C.opus",
+  "/library/previews/patch-factory-guitar-squeal-lead/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-squeal-lead/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-squeal-lead-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-squeal-lead-in2/D.opus",
+  "/library/previews/patch-factory-guitar-squeal-lead/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-squeal-lead/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-squeal-lead-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-squeal-lead-in2/E.opus",
+  "/library/previews/patch-factory-guitar-squeal-lead/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-squeal-lead/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-texas-shuffle-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-texas-shuffle-in2/A.opus",
+  "/library/previews/patch-factory-guitar-texas-shuffle/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-texas-shuffle/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-texas-shuffle-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-texas-shuffle-in2/B.opus",
+  "/library/previews/patch-factory-guitar-texas-shuffle/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-texas-shuffle/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-texas-shuffle-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-texas-shuffle-in2/C.opus",
+  "/library/previews/patch-factory-guitar-texas-shuffle/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-texas-shuffle/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-texas-shuffle-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-texas-shuffle-in2/D.opus",
+  "/library/previews/patch-factory-guitar-texas-shuffle/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-texas-shuffle/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-texas-shuffle-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-texas-shuffle-in2/E.opus",
+  "/library/previews/patch-factory-guitar-texas-shuffle/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-texas-shuffle/E.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-wailing-blues-in2/A.opus": {
-   "file": "media/library/previews/patch-factory-guitar-wailing-blues-in2/A.opus",
+  "/library/previews/patch-factory-guitar-wailing-blues/A.opus": {
+   "file": "media/library/previews/patch-factory-guitar-wailing-blues/A.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-wailing-blues-in2/B.opus": {
-   "file": "media/library/previews/patch-factory-guitar-wailing-blues-in2/B.opus",
+  "/library/previews/patch-factory-guitar-wailing-blues/B.opus": {
+   "file": "media/library/previews/patch-factory-guitar-wailing-blues/B.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-wailing-blues-in2/C.opus": {
-   "file": "media/library/previews/patch-factory-guitar-wailing-blues-in2/C.opus",
+  "/library/previews/patch-factory-guitar-wailing-blues/C.opus": {
+   "file": "media/library/previews/patch-factory-guitar-wailing-blues/C.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-wailing-blues-in2/D.opus": {
-   "file": "media/library/previews/patch-factory-guitar-wailing-blues-in2/D.opus",
+  "/library/previews/patch-factory-guitar-wailing-blues/D.opus": {
+   "file": "media/library/previews/patch-factory-guitar-wailing-blues/D.opus",
    "type": "audio/ogg"
   },
-  "/library/previews/patch-factory-guitar-wailing-blues-in2/E.opus": {
-   "file": "media/library/previews/patch-factory-guitar-wailing-blues-in2/E.opus",
+  "/library/previews/patch-factory-guitar-wailing-blues/E.opus": {
+   "file": "media/library/previews/patch-factory-guitar-wailing-blues/E.opus",
    "type": "audio/ogg"
   },
   "/library/previews/patch-factory-keys-blues-organ-ink/A.opus": {

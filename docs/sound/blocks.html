@@ -16,7 +16,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0d0f12">
-  <link rel="icon" href="../../golem-app/69a1a79/favicon.ico">
+  <link rel="icon" href="../../golem-app/98e9c4b/favicon.ico">
   <link rel="stylesheet" href="../../assets/site.css?v=427cca3a0c">
   <script data-goatcounter="https://golem.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -99,8 +99,12 @@
 <figure class="doc-screen" data-panel='{&quot;example&quot;: &quot;golem-rising-delay-presets&quot;, &quot;halo&quot;: &quot;designer.sheet&quot;}'><div class="gs-stage"></div><figcaption>The presets, on the left of the knobs: named settings for this block.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
 <ul><li><strong>Presets</strong> — named settings for this block only, factory ones and yours, in a list you can search (22 for the Tempo Delay). Loading one sets the block in <strong>every scene</strong> and clears its per-scene values; it never touches the rest of the song. <strong>Save as…</strong> keeps the current settings as a preset of your own, for one instrument or all.</li></ul>
 <figure class="doc-screen" data-panel='{&quot;example&quot;: &quot;golem-rising-delay-assign&quot;, &quot;halo&quot;: &quot;designer.sheet&quot;}'><div class="gs-stage"></div><figcaption>The MIDI assign tab: the delay is on switch 7.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
-<ul><li><strong>MIDI assign</strong> — which footswitch or expression pedal drives this block. Tap a switch to put the block on it, tap again to take it off. A long press on a tile opens the drawer straight on this tab.</li></ul>
-<h2 id="s3">Split, merge, A/B branches</h2>
+<ul><li><strong>MIDI assign</strong> — which footswitch or expression pedal drives this block. Tap a switch to put the block on it, tap again to take it off. A long press on a tile opens the drawer straight on this tab.</li><li><strong>What the switch does</strong> — some pedals have a gesture of their own: <em>Hold</em> on the delay, <em>Freeze</em> on the Leveler, <em>Kill</em> on the Killswitch. Once the block is on a switch, <strong>Switch 7 does</strong> offers it next to <strong>On / off</strong>. The gesture lasts while the switch is down; a switch that does not send its release toggles it instead.</li></ul>
+<h2 id="s3">Pedals with their own panel</h2>
+<p>A few pedals show more than knobs in their drawer.</p>
+<ul><li><strong>Anti-Feedback — Ring out</strong> (voice lanes). It finds the frequencies that ring in the room. Tap <strong>Ring out</strong>, raise the PA until it rings, then <strong>■ Stop</strong>. <strong>Found</strong> lists the frequencies; <strong>Keep</strong> copies them into the <strong>Fixed</strong> row, six at most, where they stay with the lane whichever preset of the pedal you load. <strong>Forget room</strong> empties the row when you change venue.</li><li><strong>Leveler — Learn target.</strong> The Leveler rides the volume of a voice or an instrument to hold it at one loudness. Its panel shows the gain it applies and the loudness it hears. Tap <strong>Learn target</strong> and sing or play for five seconds: the loudness it measured becomes the target. Pauses do not count.</li><li><strong>Arpeggiator, Seq Filter, Killswitch — the step grid</strong>, under <strong>More</strong>. One column per step: drag a column to set its value, tap a number to make it the last step, tap the rows below to switch a gate or an accent. The step being played lights up. The Killswitch has gates and accents only. The Arpeggiator plays its own figure until you tap <strong>Play these steps</strong>.</li></ul>
+<p>The <strong>Talkbox</strong> has no panel but wants a pedal: add one, and the expression pedal set to <strong>Effect</strong> takes its <strong>Talk</strong> knob, if no other block uses it.</p>
+<h2 id="s4">Split, merge, A/B branches</h2>
 <figure class="doc-screen" id="panel-split" data-panel='{&quot;example&quot;: &quot;golem-rising-designer&quot;, &quot;id&quot;: &quot;split&quot;}'><div class="gs-stage"></div><figcaption>Low Tide&#x27;s guitar: a split into two amps, merged back.<button type="button" class="doc-screen-reset">Back to the example</button></figcaption></figure>
 <p>A chain can <strong>split in two</strong>: two branches side by side, each with its own blocks.</p>
 <ul><li><strong>Branch A and branch B.</strong> Golem Rising&#x27;s guitar goes into a Mesa Dual Rectifier and a Mesa cabinet on A, a Roland on B. Each branch can be switched on or off <strong>per scene</strong>, with the <code>A ⏻</code> and <code>B ⏻</code> controls on the fork.</li></ul>
@@ -112,7 +116,7 @@
       <nav class="docs-pager" aria-label="Previous and next page"><a class="docs-pager__prev" href="../sound/patches.html"><small>Previous</small>Patches</a><a class="docs-pager__next" href="../sound/captures.html"><small>Next</small>Captures (NAM) and impulse responses</a></nav>
     </article>
   </main>
-  <aside class="docs-toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#s1">The block catalogue</a></li><li><a href="#s2">A block’s drawer: knobs, assign, presets</a></li><li><a href="#s3">Split, merge, A/B branches</a></li></ul></aside>
+  <aside class="docs-toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#s1">The block catalogue</a></li><li><a href="#s2">A block’s drawer: knobs, assign, presets</a></li><li><a href="#s3">Pedals with their own panel</a></li><li><a href="#s4">Split, merge, A/B branches</a></li></ul></aside>
   </div>
   <footer class="ph-foot">
     <div class="ph-foot__brand">

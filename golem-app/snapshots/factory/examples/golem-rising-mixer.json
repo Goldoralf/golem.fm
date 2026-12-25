@@ -12,15 +12,15 @@
   },
   "health": {
    "level": "warn",
-   "title": "Playing is safe. One thing to look at.",
+   "title": "Playing is safe. 2 things to look at.",
    "bad": 0,
-   "warn": 1,
-   "at": 1797615773.101
+   "warn": 2,
+   "at": 1798234935.155
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1797615534.109,
+   "skipped_at": 1798234685.415,
    "verdict": null
   },
   "display": {
@@ -65,10 +65,10 @@
    "block": "exp1"
   },
   "live_lock": false,
-  "latency_ms": null,
-  "latency_source": null,
+  "latency_ms": 21.3,
+  "latency_source": "buffers",
   "latency_split": null,
-  "latency_period": null,
+  "latency_period": 256,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -79,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1797615765,
-   "issues": [],
    "checked": 0,
-   "ok": true
+   "issues": [],
+   "ok": true,
+   "t": 1798234937
   },
   "rig_unmounted": [
    {
@@ -134,7 +134,7 @@
    "slots": [],
    "len": 0.0,
    "pos": 0.0,
-   "t": 1797615765.866192,
+   "t": 1798234929.2984362,
    "countin": null
   },
   "backing": {
@@ -474,6 +474,7 @@
    }
   },
   "standard_switches": {},
+  "gesture_switches": {},
   "standard_block": null,
   "standard_meta": {},
   "standard": {},
@@ -487,12 +488,12 @@
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 31955869696,
+   "free": 11201253376,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 18024,
+   "seconds": 3611,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -547,7 +548,7 @@
     }
    ]
   },
-  "updated": 1797615773.642496,
+  "updated": 1798234937.4211543,
   "profile": "desktop",
   "ui": {
    "windows": 0,

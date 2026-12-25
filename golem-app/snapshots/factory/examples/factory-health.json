@@ -12,15 +12,15 @@
   },
   "health": {
    "level": "warn",
-   "title": "Playing is safe. One thing to look at.",
+   "title": "Playing is safe. 2 things to look at.",
    "bad": 0,
-   "warn": 1,
-   "at": 1797615813.22
+   "warn": 2,
+   "at": 1798234980.306
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1797615534.109,
+   "skipped_at": 1798234685.415,
    "verdict": null
   },
   "display": {
@@ -65,10 +65,10 @@
    "block": "exp1"
   },
   "live_lock": false,
-  "latency_ms": null,
-  "latency_source": null,
+  "latency_ms": 21.3,
+  "latency_source": "buffers",
   "latency_split": null,
-  "latency_period": null,
+  "latency_period": 256,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -79,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1797615801,
-   "issues": [],
    "checked": 0,
-   "ok": true
+   "issues": [],
+   "ok": true,
+   "t": 1798234966
   },
   "rig_unmounted": [
    {
@@ -134,7 +134,7 @@
    "slots": [],
    "len": 0.0,
    "pos": 0.0,
-   "t": 1797615765.866192,
+   "t": 1798234929.2984362,
    "countin": null
   },
   "backing": {
@@ -474,6 +474,7 @@
    }
   },
   "standard_switches": {},
+  "gesture_switches": {},
   "standard_block": null,
   "standard_meta": {},
   "standard": {},
@@ -487,12 +488,12 @@
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 31953354752,
+   "free": 11195420672,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 18023,
+   "seconds": 3607,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -547,7 +548,7 @@
     }
    ]
   },
-  "updated": 1797615818.0640924,
+  "updated": 1798234984.7120342,
   "profile": "desktop",
   "ui": {
    "windows": 0,
@@ -559,15 +560,15 @@
  },
  "reads": {
   "/api/health/facts": {
-   "at": 1797615813.22,
-   "since_start_s": 345.3,
+   "at": 1798234980.306,
+   "since_start_s": 361.0,
    "verdict": {
     "level": "warn",
-    "title": "Playing is safe. One thing to look at.",
-    "text": "Setlist on the foot: “Factory Golem” · 65 blocks will not play here across 13 of 13 presets: 65 to download",
+    "title": "Playing is safe. 2 things to look at.",
+    "text": "Setlist on the foot: “Factory Golem” · 65 blocks will not play here across 13 of 13 presets: 65 to download · Disk: 11 GB free of 205 GB — getting tight",
     "counts": {
-     "ok": 10,
-     "warn": 1,
+     "ok": 9,
+     "warn": 2,
      "bad": 0,
      "wait": 3,
      "total": 14
@@ -578,14 +579,14 @@
      "id": "engine",
      "name": "Engine",
      "level": "ok",
-     "text": "Golem Engine golem-engine-9.9-g11-3-gcd70aa8b39 · running · talking to the bridge",
+     "text": "Golem Engine golem-engine-9.9-g14 · running · talking to the bridge",
      "source": "reaper_running · reaper_connected"
     },
     {
      "id": "audio",
      "name": "Sound card",
      "level": "ok",
-     "text": "Audio · 192 samples",
+     "text": "iTwo · 192 samples · 21.3 ms",
      "source": "audio_metrics · .clock.json"
     },
     {
@@ -607,7 +608,7 @@
      "name": "Playing",
      "level": "ok",
      "text": "“Low Tide” · 0 files loaded and checked",
-     "source": ".rig-check.json 18:43 · .livemap.json"
+     "source": ".rig-check.json 22:42 · .livemap.json"
     },
     {
      "id": "setlist",
@@ -674,15 +675,19 @@
      "id": "plugins",
      "name": "Plugins",
      "level": "ok",
-     "text": "72 of 72 block plugins found by Golem Engine",
+     "text": "81 of 81 block plugins found by Golem Engine",
      "source": ".engine-plugins.json"
     },
     {
      "id": "disk",
      "name": "Disk",
-     "level": "ok",
-     "text": "32 GB free of 205 GB",
-     "source": "disk"
+     "level": "warn",
+     "text": "11 GB free of 205 GB — getting tight",
+     "source": "disk",
+     "fix": {
+      "label": "Storage →",
+      "go": "system/content/storage"
+     }
     },
     {
      "id": "golemfm",
@@ -713,7 +718,7 @@
      "id": "cpu",
      "name": "CPU budget",
      "level": "wait",
-     "text": "not calibrated yet — golem measures each block when the rack is idle (in use (screen, 1 s ago))",
+     "text": "not calibrated yet — golem measures each block when the rack is idle (in use (screen, 0 s ago))",
      "source": "config/cpu-profile.json"
     },
     {
@@ -734,13 +739,13 @@
    "guard": {
     "free": false,
     "why": "in use (screen, 2 s ago)",
-    "idle_s": 2.1,
+    "idle_s": 2.9,
     "src": "screen"
    },
    "first_check": {
     "pending": false,
     "done_at": null,
-    "skipped_at": 1797615534.109,
+    "skipped_at": 1798234685.415,
     "verdict": null
    }
   },
@@ -752,7 +757,7 @@
    "report": null,
    "error": null,
    "at": null,
-   "now": 1797615818.123
+   "now": 1798234984.761
   },
   "/api/system": {
    "platform": "linux",
@@ -857,9 +862,9 @@
    "engine": {
     "id": "ardour",
     "name": "Golem Engine",
-    "version": "golem-engine-9.9-g11-3-gcd70aa8b39"
+    "version": "golem-engine-9.9-g14"
    },
-   "audio_dsp_load": 64.5,
+   "audio_dsp_load": 82.5,
    "audio_backend": "Dummy",
    "audio_live_buffer": true
   }
@@ -898,5 +903,5 @@
   "topbar.brand"
  ],
  "anchors_hidden": [],
- "screen": "a6460529decbdca1"
+ "screen": "1eccfa95f6131637"
 }

@@ -2,9 +2,9 @@
  "_": "Lu dans maestrium (lib/golemFx/draw.ts, pages/golem/ossBlocks.ts) par tools/import_fx.py.",
  "source": {
   "repo": "golem-fx",
-  "ref": "0.8.4",
-  "commit": "2777e15a3bfac7eead2d41714a60509a98bb82aa",
-  "tag": "0.8.4"
+  "ref": "0.8.6",
+  "commit": "cf61851ce19b889daf782c9ee85f97e88dbf00f2",
+  "tag": "0.8.6"
  },
  "blackwork": [
   "gfx-met",
@@ -22,6 +22,16 @@
    "presets": 15,
    "category": "amp",
    "color": "#552210"
+  },
+  {
+   "crate": "gfx-arp",
+   "blocks": [
+    "arpeggiator"
+   ],
+   "name": "Arp",
+   "presets": 15,
+   "category": "pitch",
+   "color": "#8a94a3"
   },
   {
    "crate": "gfx-autowah",
@@ -165,6 +175,16 @@
    "color": "#4a5a6e"
   },
   {
+   "crate": "gfx-dyneq",
+   "blocks": [
+    "dyn-eq"
+   ],
+   "name": "Dynamic EQ",
+   "presets": 16,
+   "category": "eq",
+   "color": "#8a94a3"
+  },
+  {
    "crate": "gfx-emet",
    "blocks": [
     "emet"
@@ -303,6 +323,16 @@
    "presets": 20,
    "category": "modulation",
    "color": "#2ecc71"
+  },
+  {
+   "crate": "gfx-leveler",
+   "blocks": [
+    "leveler"
+   ],
+   "name": "Leveler",
+   "presets": 11,
+   "category": "dynamics",
+   "color": "#8a94a3"
   },
   {
    "crate": "gfx-limiter",
@@ -458,6 +488,16 @@
    "color": "#8a94a3"
   },
   {
+   "crate": "gfx-seqfilter",
+   "blocks": [
+    "seq-filter"
+   ],
+   "name": "Seq Filter",
+   "presets": 14,
+   "category": "filter",
+   "color": "#8a94a3"
+  },
+  {
    "crate": "gfx-shem",
    "blocks": [
     "shem"
@@ -498,6 +538,16 @@
    "color": "#a0a8ff"
   },
   {
+   "crate": "gfx-suppressor",
+   "blocks": [
+    "feedback-suppressor"
+   ],
+   "name": "Anti-Feedback",
+   "presets": 10,
+   "category": "eq",
+   "color": "#8a94a3"
+  },
+  {
    "crate": "gfx-sustainer",
    "blocks": [
     "sustainer"
@@ -516,6 +566,16 @@
    "presets": 14,
    "category": "dynamics",
    "color": "#4a5a6e"
+  },
+  {
+   "crate": "gfx-talkbox",
+   "blocks": [
+    "talkbox"
+   ],
+   "name": "Talkbox",
+   "presets": 14,
+   "category": "filter",
+   "color": "#8a94a3"
   },
   {
    "crate": "gfx-tape",
@@ -556,6 +616,16 @@
    "presets": 14,
    "category": "utility",
    "color": "#126e1c"
+  },
+  {
+   "crate": "gfx-upright",
+   "blocks": [
+    "bass-sim"
+   ],
+   "name": "Upright",
+   "presets": 14,
+   "category": "filter",
+   "color": "#16130f"
   },
   {
    "crate": "gfx-vibrato",

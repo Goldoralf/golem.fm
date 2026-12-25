@@ -1,7 +1,7 @@
 {
- "dir": "69a1a79",
- "commit": "69a1a7955067eadf1d486b0cc552828106727def",
- "catalog_version": 52,
+ "dir": "98e9c4b",
+ "commit": "98e9c4b8ad5e512999ab0bf72c93912d3bea5674",
+ "catalog_version": 55,
  "post_reads": [
   "/api/backing/drawer",
   "/api/blocks/status",
@@ -10,7 +10,7 @@
  ],
  "shell_v": "93cfc4ccfc",
  "snapshots": {
-  "factory": "69a1a7955067eadf1d486b0cc552828106727def"
+  "factory": "98e9c4b8ad5e512999ab0bf72c93912d3bea5674"
  },
  "main": "factory"
 }

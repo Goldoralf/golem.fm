@@ -12,15 +12,15 @@
   },
   "health": {
    "level": "warn",
-   "title": "Playing is safe. One thing to look at.",
+   "title": "Playing is safe. 2 things to look at.",
    "bad": 0,
-   "warn": 1,
-   "at": 1797615818.247
+   "warn": 2,
+   "at": 1798234985.673
   },
   "first_check": {
    "pending": false,
    "done_at": null,
-   "skipped_at": 1797615534.109,
+   "skipped_at": 1798234685.415,
    "verdict": null
   },
   "display": {
@@ -65,10 +65,10 @@
    "block": "exp1"
   },
   "live_lock": false,
-  "latency_ms": null,
-  "latency_source": null,
+  "latency_ms": 21.3,
+  "latency_source": "buffers",
   "latency_split": null,
-  "latency_period": null,
+  "latency_period": 256,
   "audio_metrics": {},
   "xruns": 0,
   "xruns_recent": 0,
@@ -79,10 +79,10 @@
   },
   "midi": {},
   "rig_check": {
-   "t": 1797615801,
-   "issues": [],
    "checked": 0,
-   "ok": true
+   "issues": [],
+   "ok": true,
+   "t": 1798234966
   },
   "rig_unmounted": [
    {
@@ -134,7 +134,7 @@
    "slots": [],
    "len": 0.0,
    "pos": 0.0,
-   "t": 1797615765.866192,
+   "t": 1798234929.2984362,
    "countin": null
   },
   "backing": {
@@ -474,6 +474,7 @@
    }
   },
   "standard_switches": {},
+  "gesture_switches": {},
   "standard_block": null,
   "standard_meta": {},
   "standard": {},
@@ -487,12 +488,12 @@
   "perf_error": "",
   "perf_countin": null,
   "disk": {
-   "free": 31953354752,
+   "free": 11195420672,
    "takes": 0,
    "rate": 1440000,
    "lanes": 5,
    "measured": false,
-   "seconds": 18023,
+   "seconds": 3607,
    "warn_minutes": 15.0
   },
   "foot_select": null,
@@ -547,7 +548,7 @@
     }
    ]
   },
-  "updated": 1797615818.4608793,
+  "updated": 1798234987.192068,
   "profile": "desktop",
   "ui": {
    "windows": 0,
@@ -561,15 +562,15 @@
   "/api/storage": {
    "disk": {
     "total": 205166764032,
-    "used": 162714218496,
-    "free": 31956090880
+    "used": 183474245632,
+    "free": 11196063744
    },
    "music": {
     "amps": 0,
     "cabs": 0,
     "pedals": 0,
-    "presets": 239714,
-    "patches": 633879,
+    "presets": 241207,
+    "patches": 636733,
     "banks": 14104,
     "settings": 195594,
     "kits": 8919014,
@@ -580,11 +581,11 @@
     "standards": 2623,
     "vocals": 0
    },
-   "music_total": 10483603,
+   "music_total": 10487950,
    "counts": {
     "presets": {
      "n": 13,
-     "bytes": 239714,
+     "bytes": 241207,
      "templates": 0
     },
     "banks": {
@@ -623,11 +624,11 @@
     },
     "patches": {
      "n": 53,
-     "bytes": 633879
+     "bytes": 636733
     },
     "blockpresets": {
      "n": 0,
-     "factory": 843,
+     "factory": 980,
      "bytes": 0
     },
     "settings": {
@@ -699,7 +700,7 @@
     }
    ],
    "caches_total": 470282,
-   "other": 162699138836,
+   "other": 183459161625,
    "last": {},
    "last_full": null
   }
